@@ -1,6 +1,6 @@
 {
-  "shorts_score": 158.35,
-  "long_score": 8.62,
+  "shorts_score": 153.84,
+  "long_score": 8.81,
   "winning_topics": [
     "California Sues OpenAI Over Safety",
     "Nvidia's AI Ban & Trump News Today: Market Bubble Alert?",
@@ -18,43 +18,45 @@
     "urgent_breaking"
   ],
   "winning_keywords": [
+    "california lawsuit",
+    "gaming trends",
+    "gpu prices",
+    "china trade",
     "tech trends",
     "rockstargames",
     "techtrends",
+    "gta 5 boston",
     "openai",
-    "gaming trends",
-    "gta 6 jason",
-    "gta 6 protagonist",
-    "gta vi",
-    "gpu prices",
-    "nasdaq"
+    "gta6"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
   ],
   "healed_video_ids": [
-    "nOCipIXNA7I",
     "rb0izYGOOko",
-    "ZTMtdvXJP5E",
-    "1ka0J_1dVSI",
-    "qXLt3KBlrnM",
-    "vrOdU9BBemg",
-    "vrJjqMOFDDg",
-    "vz_JK9KKjfU",
-    "EtZKD_iKxKs",
+    "nOCipIXNA7I",
     "dYRXflwqBKs",
-    "xUrIq5bk_4A",
-    "ePYZHC08sk0",
-    "VEzs8BkS5_0",
-    "Smrckh59xK8",
-    "5GIkCYSyTP0",
-    "6sg1g72WpBI",
-    "bJp6KeMsY4A",
-    "uQ4coYqSoLs",
-    "4iMi3mW0qy8",
-    "cGp92koOp_A",
+    "vz_JK9KKjfU",
     "ysi9Vb_ieE8",
-    "rkJDper6Tv0"
+    "cGp92koOp_A",
+    "6sg1g72WpBI",
+    "vrOdU9BBemg",
+    "Q2A0jsTLS3E",
+    "5GIkCYSyTP0",
+    "4iMi3mW0qy8",
+    "qXLt3KBlrnM",
+    "VEzs8BkS5_0",
+    "bJp6KeMsY4A",
+    "rkJDper6Tv0",
+    "EtZKD_iKxKs",
+    "Smrckh59xK8",
+    "vrJjqMOFDDg",
+    "1ka0J_1dVSI",
+    "xUrIq5bk_4A",
+    "uQ4coYqSoLs",
+    "UkqD6R2q9II",
+    "ZTMtdvXJP5E",
+    "ePYZHC08sk0"
   ],
   "best_long_video_id": "dYRXflwqBKs",
   "endscreen_picks": {
@@ -64,9 +66,9 @@
       "views": 41
     },
     "boost": {
-      "id": "Q2A0jsTLS3E",
-      "title": "Nvidia Press Conference Today: The Chip Market Bubble Alert",
-      "views": 0
+      "id": "eV59AHFY5n8",
+      "title": "Nvidia\u2019s High-Stakes Comeback: The Jensen Huang Scandal and Your Portfolio",
+      "views": 2
     }
   },
   "last_branding_sync_utc": "2026-11-27T13:40:56Z",
@@ -88,117 +90,117 @@
   ],
   "hourly_stats": {
     "shorts": {
+      "8": {
+        "count": 3,
+        "avg_views": 48.7,
+        "avg_reach": 57.38
+      },
       "1": {
         "count": 1,
-        "avg_views": 2.0,
-        "avg_reach": 11.87
+        "avg_views": 3.0,
+        "avg_reach": 9.12
       },
       "23": {
         "count": 6,
-        "avg_views": 124.0,
-        "avg_reach": 183.85
+        "avg_views": 125.0,
+        "avg_reach": 179.41
       },
       "13": {
         "count": 2,
-        "avg_views": 51.0,
-        "avg_reach": 117.57
+        "avg_views": 54.0,
+        "avg_reach": 108.53
       },
       "21": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 7.33
+        "avg_reach": 6.58
       },
       "19": {
         "count": 6,
         "avg_views": 544.3,
-        "avg_reach": 656.7
+        "avg_reach": 644.44
       },
       "11": {
         "count": 2,
         "avg_views": 21.0,
-        "avg_reach": 38.38
+        "avg_reach": 36.43
       },
       "10": {
         "count": 2,
         "avg_views": 33.0,
-        "avg_reach": 43.79
+        "avg_reach": 42.84
       },
       "20": {
         "count": 1,
         "avg_views": 58.0,
-        "avg_reach": 74.54
+        "avg_reach": 72.72
       },
       "12": {
         "count": 2,
         "avg_views": 10.0,
-        "avg_reach": 17.48
-      },
-      "8": {
-        "count": 2,
-        "avg_views": 72.5,
-        "avg_reach": 82.11
+        "avg_reach": 17.16
       },
       "17": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 3.91
+        "avg_reach": 3.83
       },
       "9": {
         "count": 2,
         "avg_views": 56.0,
-        "avg_reach": 64.05
+        "avg_reach": 63.06
       },
       "0": {
         "count": 1,
         "avg_views": 336.0,
-        "avg_reach": 370.89
+        "avg_reach": 365.18
       },
       "15": {
         "count": 1,
         "avg_views": 7.0,
-        "avg_reach": 11.7
+        "avg_reach": 11.56
       },
       "14": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 8.35
+        "avg_reach": 8.25
       }
     },
     "long": {
       "4": {
         "count": 4,
-        "avg_views": 12.5,
-        "avg_reach": 19.58
+        "avg_views": 13.2,
+        "avg_reach": 21.87
       },
       "10": {
         "count": 3,
         "avg_views": 14.7,
-        "avg_reach": 29.7
+        "avg_reach": 27.8
       },
       "20": {
         "count": 1,
         "avg_views": 7.0,
-        "avg_reach": 25.47
+        "avg_reach": 22.89
       },
       "21": {
         "count": 4,
         "avg_views": 6.0,
-        "avg_reach": 13.05
+        "avg_reach": 12.65
       },
       "22": {
         "count": 1,
         "avg_views": 4.0,
-        "avg_reach": 7.45
+        "avg_reach": 7.31
       },
       "6": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 1.96
+        "avg_reach": 1.94
       },
       "17": {
         "count": 2,
         "avg_views": 3.5,
-        "avg_reach": 5.87
+        "avg_reach": 5.79
       }
     }
   },
@@ -218,66 +220,71 @@
         "hour_et": 8,
         "format": "shorts",
         "publish_at_utc": "2026-12-01T13:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-02T01:15:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 22,
+    "total_recorded": 23,
     "winning_font": "Bangers",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
       "Bangers": {
-        "count": 3,
-        "avg_ctr_proxy": 1.826,
-        "avg_views": 322.0
+        "count": 4,
+        "avg_ctr_proxy": 1.372,
+        "avg_views": 241.8
       },
       "Poppins Black": {
         "count": 4,
-        "avg_ctr_proxy": 0.323,
-        "avg_views": 18.5
+        "avg_ctr_proxy": 0.321,
+        "avg_views": 20.0
       },
       "Oswald": {
         "count": 4,
-        "avg_ctr_proxy": 0.259,
-        "avg_views": 9.5
+        "avg_ctr_proxy": 0.25,
+        "avg_views": 9.8
       },
       "Bebas Neue": {
         "count": 3,
-        "avg_ctr_proxy": 0.784,
-        "avg_views": 160.7
+        "avg_ctr_proxy": 0.797,
+        "avg_views": 161.3
       },
       "Anton": {
         "count": 3,
-        "avg_ctr_proxy": 0.194,
-        "avg_views": 31.7
+        "avg_ctr_proxy": 0.195,
+        "avg_views": 33.0
       },
       "Lilita One": {
         "count": 4,
-        "avg_ctr_proxy": 0.445,
-        "avg_views": 11.5
+        "avg_ctr_proxy": 0.539,
+        "avg_views": 12.2
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 4,
-        "avg_ctr_proxy": 0.28,
-        "avg_views": 20.2
+        "avg_ctr_proxy": 0.264,
+        "avg_views": 21.8
       },
       "minimal_big_stat": {
         "count": 4,
-        "avg_ctr_proxy": 0.341,
-        "avg_views": 17.2
+        "avg_ctr_proxy": 0.329,
+        "avg_views": 18.2
       },
       "split_vs_drama": {
         "count": 4,
-        "avg_ctr_proxy": 0.24,
-        "avg_views": 3.2
+        "avg_ctr_proxy": 0.229,
+        "avg_views": 3.5
       },
       "mrbeast_top_boom": {
-        "count": 4,
-        "avg_ctr_proxy": 0.359,
-        "avg_views": 24.5
+        "count": 5,
+        "avg_ctr_proxy": 0.378,
+        "avg_views": 20.8
       }
     },
     "records": {
@@ -289,7 +296,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-26T22:04:23Z",
         "views": 937,
-        "ctr_proxy": 4.44
+        "ctr_proxy": 4.515
       },
       "rb0izYGOOko": {
         "font": "Poppins Black",
@@ -299,7 +306,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T00:06:07Z",
         "views": 58,
-        "ctr_proxy": 0.274
+        "ctr_proxy": 0.279
       },
       "4iMi3mW0qy8": {
         "font": "Oswald",
@@ -309,7 +316,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-27T02:09:31Z",
         "views": 9,
-        "ctr_proxy": 0.862
+        "ctr_proxy": 0.831
       },
       "vz_JK9KKjfU": {
         "font": "Bebas Neue",
@@ -319,7 +326,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T03:51:02Z",
         "views": 411,
-        "ctr_proxy": 1.94
+        "ctr_proxy": 1.972
       },
       "6sg1g72WpBI": {
         "font": "Anton",
@@ -329,7 +336,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T13:14:09Z",
         "views": 25,
-        "ctr_proxy": 0.125
+        "ctr_proxy": 0.127
       },
       "ysi9Vb_ieE8": {
         "font": "Lilita One",
@@ -339,7 +346,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T21:39:50Z",
         "views": 33,
-        "ctr_proxy": 0.181
+        "ctr_proxy": 0.183
       },
       "EtZKD_iKxKs": {
         "font": "Oswald",
@@ -349,7 +356,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T23:46:53Z",
         "views": 25,
-        "ctr_proxy": 0.129
+        "ctr_proxy": 0.13
       },
       "bJp6KeMsY4A": {
         "font": "Poppins Black",
@@ -359,7 +366,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T01:48:35Z",
         "views": 9,
-        "ctr_proxy": 0.916
+        "ctr_proxy": 0.877
       },
       "5GIkCYSyTP0": {
         "font": "Bangers",
@@ -369,7 +376,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T03:33:27Z",
         "views": 22,
-        "ctr_proxy": 0.114
+        "ctr_proxy": 0.115
       },
       "xUrIq5bk_4A": {
         "font": "Lilita One",
@@ -379,7 +386,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T08:33:49Z",
         "views": 9,
-        "ctr_proxy": 0.956
+        "ctr_proxy": 0.91
       },
       "VEzs8BkS5_0": {
         "font": "Anton",
@@ -389,7 +396,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T12:20:34Z",
         "views": 37,
-        "ctr_proxy": 0.194
+        "ctr_proxy": 0.195
       },
       "ZTMtdvXJP5E": {
         "font": "Bebas Neue",
@@ -398,8 +405,8 @@
         "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
         "is_shorts": true,
         "uploaded_utc": "2026-11-29T12:36:00Z",
-        "views": 69,
-        "ctr_proxy": 0.399
+        "views": 71,
+        "ctr_proxy": 0.404
       },
       "Smrckh59xK8": {
         "font": "Poppins Black",
@@ -429,7 +436,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T01:01:24Z",
         "views": 7,
-        "ctr_proxy": 0.923
+        "ctr_proxy": 0.842
       },
       "nOCipIXNA7I": {
         "font": "Oswald",
@@ -439,7 +446,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T02:59:31Z",
         "views": 2,
-        "ctr_proxy": 0.015
+        "ctr_proxy": 0.014
       },
       "ePYZHC08sk0": {
         "font": "Lilita One",
@@ -449,7 +456,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T09:05:20Z",
         "views": 4,
-        "ctr_proxy": 0.641
+        "ctr_proxy": 0.551
       },
       "1ka0J_1dVSI": {
         "font": "Anton",
@@ -458,7 +465,7 @@
         "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T14:26:20Z",
-        "views": 33,
+        "views": 37,
         "ctr_proxy": 0.263
       },
       "BEfh4twWOEg": {
@@ -468,8 +475,8 @@
         "topic": "Nvidia CEO to Avoid Intelligence Committee Scrutiny & AI Bubble Deflat",
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T03:08:41Z",
-        "views": 7,
-        "ctr_proxy": 0.102
+        "views": 13,
+        "ctr_proxy": 0.126
       },
       "UkqD6R2q9II": {
         "font": "Oswald",
@@ -478,8 +485,8 @@
         "topic": "GTA 6 Release Chaos and Real Driving Physics",
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T06:08:35Z",
-        "views": 2,
-        "ctr_proxy": 0.028
+        "views": 3,
+        "ctr_proxy": 0.026
       },
       "Q2A0jsTLS3E": {
         "font": "Lilita One",
@@ -488,8 +495,8 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": false,
         "uploaded_utc": "2026-12-01T08:59:14Z",
-        "views": 0,
-        "ctr_proxy": 0.0
+        "views": 3,
+        "ctr_proxy": 0.512
       },
       "6BApYRltAkM": {
         "font": "Bangers",
@@ -498,12 +505,22 @@
         "topic": "Youth Sports Division & Private Equity Takeover",
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T10:15:07Z",
+        "views": 1,
+        "ctr_proxy": 0.017
+      },
+      "Fxvl2TA49kk": {
+        "font": "Anton",
+        "layout": "upper_left_hero",
+        "accent": "gold",
+        "topic": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick & Broadc",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-01T18:10:11Z",
         "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-01T10:11:18Z",
+  "last_updated_utc": "2026-12-01T17:59:25Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
