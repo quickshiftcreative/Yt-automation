@@ -1,6 +1,6 @@
 {
-  "shorts_score": 168.45,
-  "long_score": 9.0,
+  "shorts_score": 163.37,
+  "long_score": 9.13,
   "winning_topics": [
     "California Sues OpenAI Over Safety",
     "Nvidia's AI Ban & Trump News Today: Market Bubble Alert?",
@@ -14,20 +14,20 @@
   ],
   "winning_title_patterns": [
     "direct_statement",
-    "urgent_breaking",
-    "curiosity_question"
+    "curiosity_question",
+    "urgent_breaking"
   ],
   "winning_keywords": [
-    "gta 6 jason",
-    "gta 6 protagonist",
-    "gta vi",
-    "grand theft auto 6",
-    "nasdaq",
+    "california lawsuit",
+    "gaming trends",
+    "gpu prices",
+    "china trade",
+    "tech trends",
     "rockstargames",
     "techtrends",
-    "boston news",
     "gta 5 boston",
-    "gaming trends"
+    "openai",
+    "gta6"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -88,191 +88,181 @@
   ],
   "hourly_stats": {
     "shorts": {
+      "23": {
+        "count": 6,
+        "avg_views": 123.7,
+        "avg_reach": 190.52
+      },
       "13": {
         "count": 2,
-        "avg_views": 45.5,
-        "avg_reach": 125.99
-      },
-      "23": {
-        "count": 5,
-        "avg_views": 147.0,
-        "avg_reach": 212.46
+        "avg_views": 49.0,
+        "avg_reach": 124.18
       },
       "21": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 8.34
+        "avg_reach": 7.86
       },
       "19": {
         "count": 6,
         "avg_views": 544.3,
-        "avg_reach": 669.02
+        "avg_reach": 663.66
       },
       "11": {
         "count": 2,
         "avg_views": 21.0,
-        "avg_reach": 40.6
+        "avg_reach": 39.6
       },
       "10": {
         "count": 2,
         "avg_views": 33.0,
-        "avg_reach": 44.75
+        "avg_reach": 44.33
       },
       "20": {
         "count": 1,
-        "avg_views": 56.0,
-        "avg_reach": 74.08
+        "avg_views": 58.0,
+        "avg_reach": 75.58
       },
       "12": {
         "count": 2,
         "avg_views": 10.0,
-        "avg_reach": 17.8
+        "avg_reach": 17.66
       },
       "8": {
         "count": 2,
         "avg_views": 72.5,
-        "avg_reach": 83.48
+        "avg_reach": 82.88
       },
       "17": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 4.0
+        "avg_reach": 3.96
       },
       "9": {
         "count": 2,
         "avg_views": 56.0,
-        "avg_reach": 65.03
+        "avg_reach": 64.61
       },
       "0": {
         "count": 1,
         "avg_views": 336.0,
-        "avg_reach": 376.53
+        "avg_reach": 374.09
       },
       "15": {
         "count": 1,
         "avg_views": 7.0,
-        "avg_reach": 11.84
+        "avg_reach": 11.78
       },
       "14": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 8.44
+        "avg_reach": 8.4
       }
     },
     "long": {
       "10": {
         "count": 3,
-        "avg_views": 14.0,
-        "avg_reach": 28.32
+        "avg_views": 14.3,
+        "avg_reach": 29.27
       },
       "20": {
         "count": 1,
-        "avg_views": 6.0,
-        "avg_reach": 24.76
+        "avg_views": 7.0,
+        "avg_reach": 27.27
       },
       "21": {
         "count": 4,
         "avg_views": 6.0,
-        "avg_reach": 13.47
+        "avg_reach": 13.29
       },
       "4": {
         "count": 3,
         "avg_views": 16.7,
-        "avg_reach": 26.65
+        "avg_reach": 26.42
       },
       "22": {
         "count": 1,
         "avg_views": 4.0,
-        "avg_reach": 7.58
+        "avg_reach": 7.52
       },
       "6": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 1.99
+        "avg_reach": 1.98
       },
       "17": {
         "count": 2,
         "avg_views": 3.5,
-        "avg_reach": 5.93
+        "avg_reach": 5.91
       }
     }
   },
   "scheduled_slots": {
-    "2026-11-30": [
+    "2026-12-01": [
       {
-        "hour_et": 10,
-        "format": "long",
-        "publish_at_utc": "2026-11-30T15:15:00Z"
-      },
-      {
-        "hour_et": 13,
+        "hour_et": 1,
         "format": "shorts",
-        "publish_at_utc": "2026-11-30T18:15:00Z"
-      },
-      {
-        "hour_et": 23,
-        "format": "shorts",
-        "publish_at_utc": "2026-12-01T04:15:00Z"
+        "publish_at_utc": "2026-12-01T06:45:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 19,
+    "total_recorded": 20,
     "winning_font": "Bangers",
     "winning_layout": "mrbeast_top_boom",
     "font_stats": {
       "Bangers": {
         "count": 3,
-        "avg_ctr_proxy": 1.72,
-        "avg_views": 321.7
+        "avg_ctr_proxy": 1.786,
+        "avg_views": 322.0
       },
       "Poppins Black": {
-        "count": 3,
-        "avg_ctr_proxy": 0.383,
-        "avg_views": 21.7
+        "count": 4,
+        "avg_ctr_proxy": 0.318,
+        "avg_views": 18.0
       },
       "Oswald": {
         "count": 3,
-        "avg_ctr_proxy": 0.326,
+        "avg_ctr_proxy": 0.321,
         "avg_views": 12.0
       },
       "Bebas Neue": {
         "count": 3,
-        "avg_ctr_proxy": 0.748,
-        "avg_views": 159.7
+        "avg_ctr_proxy": 0.769,
+        "avg_views": 160.7
       },
       "Anton": {
         "count": 3,
-        "avg_ctr_proxy": 0.177,
-        "avg_views": 28.3
+        "avg_ctr_proxy": 0.189,
+        "avg_views": 30.3
       },
       "Lilita One": {
         "count": 3,
-        "avg_ctr_proxy": 0.497,
-        "avg_views": 14.7
+        "avg_ctr_proxy": 0.532,
+        "avg_views": 15.0
       }
     },
     "layout_stats": {
       "upper_left_hero": {
-        "count": 3,
-        "avg_ctr_proxy": 0.245,
-        "avg_views": 24.0
+        "count": 4,
+        "avg_ctr_proxy": 0.249,
+        "avg_views": 19.5
       },
       "minimal_big_stat": {
         "count": 4,
-        "avg_ctr_proxy": 0.327,
-        "avg_views": 14.8
+        "avg_ctr_proxy": 0.328,
+        "avg_views": 16.2
       },
       "split_vs_drama": {
         "count": 3,
-        "avg_ctr_proxy": 0.304,
+        "avg_ctr_proxy": 0.297,
         "avg_views": 3.7
       },
       "mrbeast_top_boom": {
         "count": 3,
-        "avg_ctr_proxy": 0.441,
-        "avg_views": 32.0
+        "avg_ctr_proxy": 0.474,
+        "avg_views": 32.7
       }
     },
     "records": {
@@ -284,7 +274,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-26T22:04:23Z",
         "views": 937,
-        "ctr_proxy": 4.225
+        "ctr_proxy": 4.333
       },
       "rb0izYGOOko": {
         "font": "Poppins Black",
@@ -293,8 +283,8 @@
         "topic": "Grand Theft Boston AI Parody",
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T00:06:07Z",
-        "views": 56,
-        "ctr_proxy": 0.252
+        "views": 58,
+        "ctr_proxy": 0.267
       },
       "4iMi3mW0qy8": {
         "font": "Oswald",
@@ -304,7 +294,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-27T02:09:31Z",
         "views": 9,
-        "ctr_proxy": 0.839
+        "ctr_proxy": 0.821
       },
       "vz_JK9KKjfU": {
         "font": "Bebas Neue",
@@ -313,8 +303,8 @@
         "topic": "GTA Boston AI Parody & Local News Buzz",
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T03:51:02Z",
-        "views": 409,
-        "ctr_proxy": 1.838
+        "views": 411,
+        "ctr_proxy": 1.894
       },
       "6sg1g72WpBI": {
         "font": "Anton",
@@ -324,7 +314,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T13:14:09Z",
         "views": 25,
-        "ctr_proxy": 0.119
+        "ctr_proxy": 0.122
       },
       "ysi9Vb_ieE8": {
         "font": "Lilita One",
@@ -334,7 +324,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T21:39:50Z",
         "views": 33,
-        "ctr_proxy": 0.174
+        "ctr_proxy": 0.178
       },
       "EtZKD_iKxKs": {
         "font": "Oswald",
@@ -344,7 +334,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T23:46:53Z",
         "views": 25,
-        "ctr_proxy": 0.124
+        "ctr_proxy": 0.126
       },
       "bJp6KeMsY4A": {
         "font": "Poppins Black",
@@ -354,7 +344,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T01:48:35Z",
         "views": 9,
-        "ctr_proxy": 0.898
+        "ctr_proxy": 0.876
       },
       "5GIkCYSyTP0": {
         "font": "Bangers",
@@ -364,7 +354,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T03:33:27Z",
         "views": 22,
-        "ctr_proxy": 0.109
+        "ctr_proxy": 0.112
       },
       "xUrIq5bk_4A": {
         "font": "Lilita One",
@@ -374,7 +364,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T08:33:49Z",
         "views": 9,
-        "ctr_proxy": 0.944
+        "ctr_proxy": 0.918
       },
       "VEzs8BkS5_0": {
         "font": "Anton",
@@ -384,7 +374,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T12:20:34Z",
         "views": 37,
-        "ctr_proxy": 0.187
+        "ctr_proxy": 0.191
       },
       "ZTMtdvXJP5E": {
         "font": "Bebas Neue",
@@ -393,8 +383,8 @@
         "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
         "is_shorts": true,
         "uploaded_utc": "2026-11-29T12:36:00Z",
-        "views": 68,
-        "ctr_proxy": 0.39
+        "views": 69,
+        "ctr_proxy": 0.398
       },
       "Smrckh59xK8": {
         "font": "Poppins Black",
@@ -423,8 +413,8 @@
         "topic": "Nvidia's AI Ban & Market Bubble Alert",
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T01:01:24Z",
-        "views": 6,
-        "ctr_proxy": 0.825
+        "views": 7,
+        "ctr_proxy": 0.912
       },
       "nOCipIXNA7I": {
         "font": "Oswald",
@@ -443,8 +433,8 @@
         "topic": "Nvidia AI Ban & Stock Market Bubble Alert",
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T09:05:20Z",
-        "views": 2,
-        "ctr_proxy": 0.373
+        "views": 3,
+        "ctr_proxy": 0.501
       },
       "1ka0J_1dVSI": {
         "font": "Anton",
@@ -453,8 +443,8 @@
         "topic": "The Best AI Stocks to Buy Now vs Global Memory Shortage Crisis",
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T14:26:20Z",
-        "views": 23,
-        "ctr_proxy": 0.226
+        "views": 29,
+        "ctr_proxy": 0.254
       },
       "BEfh4twWOEg": {
         "font": "Poppins Black",
@@ -463,12 +453,22 @@
         "topic": "Nvidia CEO to Avoid Intelligence Committee Scrutiny & AI Bubble Deflat",
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T03:08:41Z",
+        "views": 5,
+        "ctr_proxy": 0.127
+      },
+      "UkqD6R2q9II": {
+        "font": "Oswald",
+        "layout": "split_vs_drama",
+        "accent": "gold",
+        "topic": "GTA 6 Release Chaos and Real Driving Physics",
+        "is_shorts": true,
+        "uploaded_utc": "2026-12-01T06:08:35Z",
         "views": 0,
         "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-01T03:05:51Z",
+  "last_updated_utc": "2026-12-01T06:05:52Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
