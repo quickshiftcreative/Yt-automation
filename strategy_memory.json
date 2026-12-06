@@ -1,6 +1,6 @@
 {
-  "shorts_score": 97.59,
-  "long_score": 8.73,
+  "shorts_score": 95.46,
+  "long_score": 9.07,
   "winning_topics": [
     "Nvidia's AI Ban & Trump News Today: Market Bubble Alert?",
     "Boston GTA Just Dropped and It's Wild \ud83c\udfae",
@@ -18,16 +18,16 @@
     "urgent_breaking"
   ],
   "winning_keywords": [
-    "nasdaq",
     "quick shift creative",
     "openai",
-    "china trade",
     "gaming trends",
-    "nvidia ceo jensen huang hearing",
     "nvidia ceo jensen huang testifies",
     "nvidia ceo jensen huang testifies before congress",
     "nvidia ceo jensen huang testifies before u.s. senate",
-    "nvidia ceo jensen huang testifies before us senate cspan"
+    "nvidia ceo jensen huang testifies before us senate cspan",
+    "boston news",
+    "gta 5 boston",
+    "call of duty news"
   ],
   "recent_viewer_comments": [
     "@QuickShiftCreative: Are we looking at a permanent market shift or just pure hype? Drop 1 for real shift, 2 for pure hype, and let's debate."
@@ -99,40 +99,40 @@
     22,
     17,
     23,
-    8
+    0
   ],
   "top_hours_long_et": [
     10,
     19,
-    4,
-    12
+    12,
+    4
   ],
   "hourly_stats": {
     "shorts": {
+      "19": {
+        "count": 8,
+        "avg_views": 174.9,
+        "avg_reach": 225.4
+      },
       "8": {
         "count": 4,
         "avg_views": 72.2,
-        "avg_reach": 167.14
+        "avg_reach": 157.55
       },
       "23": {
         "count": 8,
         "avg_views": 116.9,
-        "avg_reach": 160.89
+        "avg_reach": 157.97
       },
       "22": {
         "count": 1,
-        "avg_views": 89.0,
-        "avg_reach": 205.36
-      },
-      "19": {
-        "count": 7,
-        "avg_views": 199.4,
-        "avg_reach": 260.78
+        "avg_views": 106.0,
+        "avg_reach": 251.97
       },
       "0": {
         "count": 1,
-        "avg_views": 154.0,
-        "avg_reach": 264.51
+        "avg_views": 157.0,
+        "avg_reach": 263.58
       },
       "18": {
         "count": 1,
@@ -142,59 +142,59 @@
       "16": {
         "count": 1,
         "avg_views": 176.0,
-        "avg_reach": 264.62
+        "avg_reach": 260.11
       },
       "13": {
         "count": 3,
         "avg_views": 41.0,
-        "avg_reach": 48.23
+        "avg_reach": 47.98
       },
       "9": {
         "count": 1,
         "avg_views": 3.0,
-        "avg_reach": 7.16
+        "avg_reach": 7.08
       },
       "1": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 5.55
+        "avg_reach": 5.51
       },
       "21": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 3.82
+        "avg_reach": 3.8
       },
       "11": {
         "count": 2,
         "avg_views": 22.5,
-        "avg_reach": 27.65
+        "avg_reach": 27.54
       },
       "10": {
         "count": 1,
         "avg_views": 25.0,
-        "avg_reach": 30.37
+        "avg_reach": 30.27
       },
       "20": {
         "count": 1,
         "avg_views": 68.0,
-        "avg_reach": 68.96
+        "avg_reach": 68.78
       },
       "12": {
         "count": 1,
         "avg_views": 8.0,
-        "avg_reach": 13.07
+        "avg_reach": 13.03
       }
     },
     "long": {
       "4": {
         "count": 3,
         "avg_views": 16.7,
-        "avg_reach": 24.24
+        "avg_reach": 23.83
       },
       "21": {
-        "count": 5,
-        "avg_views": 4.6,
-        "avg_reach": 7.81
+        "count": 4,
+        "avg_views": 4.8,
+        "avg_reach": 8.11
       },
       "17": {
         "count": 1,
@@ -204,17 +204,17 @@
       "18": {
         "count": 1,
         "avg_views": 2.0,
-        "avg_reach": 2.6
+        "avg_reach": 2.57
       },
       "20": {
         "count": 2,
         "avg_views": 6.0,
-        "avg_reach": 10.72
+        "avg_reach": 10.66
       },
       "10": {
         "count": 3,
         "avg_views": 14.7,
-        "avg_reach": 19.9
+        "avg_reach": 19.82
       }
     }
   },
@@ -239,65 +239,70 @@
         "hour_et": 22,
         "format": "shorts",
         "publish_at_utc": "2026-12-06T03:15:00Z"
+      },
+      {
+        "hour_et": 20,
+        "format": "long",
+        "publish_at_utc": "2026-12-06T01:45:00Z"
       }
     ]
   },
   "thumbnail_experiments": {
     "target_videos": 50,
-    "total_recorded": 44,
+    "total_recorded": 45,
     "winning_font": "Bangers",
     "winning_layout": "minimal_big_stat",
     "font_stats": {
       "Bangers": {
         "count": 10,
-        "avg_ctr_proxy": 1.257,
-        "avg_views": 144.4
+        "avg_ctr_proxy": 1.269,
+        "avg_views": 144.7
       },
       "Poppins Black": {
-        "count": 6,
-        "avg_ctr_proxy": 0.639,
-        "avg_views": 56.3
+        "count": 7,
+        "avg_ctr_proxy": 0.548,
+        "avg_views": 48.7
       },
       "Oswald": {
         "count": 6,
-        "avg_ctr_proxy": 0.424,
+        "avg_ctr_proxy": 0.423,
         "avg_views": 36.2
       },
       "Bebas Neue": {
         "count": 7,
-        "avg_ctr_proxy": 0.882,
+        "avg_ctr_proxy": 0.887,
         "avg_views": 108.3
       },
       "Anton": {
         "count": 6,
-        "avg_ctr_proxy": 0.349,
-        "avg_views": 35.7
+        "avg_ctr_proxy": 0.385,
+        "avg_views": 38.5
       },
       "Lilita One": {
         "count": 7,
-        "avg_ctr_proxy": 0.374,
+        "avg_ctr_proxy": 0.357,
         "avg_views": 8.4
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 9,
-        "avg_ctr_proxy": 0.373,
-        "avg_views": 28.7
+        "avg_ctr_proxy": 0.37,
+        "avg_views": 29.0
       },
       "minimal_big_stat": {
-        "count": 10,
-        "avg_ctr_proxy": 0.801,
-        "avg_views": 75.9
+        "count": 11,
+        "avg_ctr_proxy": 0.749,
+        "avg_views": 70.8
       },
       "split_vs_drama": {
         "count": 9,
-        "avg_ctr_proxy": 0.24,
+        "avg_ctr_proxy": 0.229,
         "avg_views": 11.4
       },
       "mrbeast_top_boom": {
         "count": 9,
-        "avg_ctr_proxy": 0.607,
+        "avg_ctr_proxy": 0.602,
         "avg_views": 49.1
       }
     },
@@ -310,7 +315,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-26T22:04:23Z",
         "views": 937,
-        "ctr_proxy": 6.498
+        "ctr_proxy": 6.635
       },
       "rb0izYGOOko": {
         "font": "Poppins Black",
@@ -320,7 +325,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T00:06:07Z",
         "views": 68,
-        "ctr_proxy": 0.469
+        "ctr_proxy": 0.479
       },
       "4iMi3mW0qy8": {
         "font": "Oswald",
@@ -330,7 +335,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-27T02:09:31Z",
         "views": 9,
-        "ctr_proxy": 0.746
+        "ctr_proxy": 0.716
       },
       "vz_JK9KKjfU": {
         "font": "Bebas Neue",
@@ -340,7 +345,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T03:51:02Z",
         "views": 429,
-        "ctr_proxy": 2.958
+        "ctr_proxy": 3.02
       },
       "6sg1g72WpBI": {
         "font": "Anton",
@@ -350,7 +355,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T13:14:09Z",
         "views": 25,
-        "ctr_proxy": 0.178
+        "ctr_proxy": 0.182
       },
       "ysi9Vb_ieE8": {
         "font": "Lilita One",
@@ -360,7 +365,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T21:39:50Z",
         "views": 33,
-        "ctr_proxy": 0.249
+        "ctr_proxy": 0.254
       },
       "EtZKD_iKxKs": {
         "font": "Oswald",
@@ -370,7 +375,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-27T23:46:53Z",
         "views": 25,
-        "ctr_proxy": 0.179
+        "ctr_proxy": 0.183
       },
       "bJp6KeMsY4A": {
         "font": "Poppins Black",
@@ -380,7 +385,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T01:48:35Z",
         "views": 9,
-        "ctr_proxy": 0.76
+        "ctr_proxy": 0.73
       },
       "5GIkCYSyTP0": {
         "font": "Bangers",
@@ -390,7 +395,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T03:33:27Z",
         "views": 22,
-        "ctr_proxy": 0.159
+        "ctr_proxy": 0.162
       },
       "xUrIq5bk_4A": {
         "font": "Lilita One",
@@ -400,7 +405,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T08:33:49Z",
         "views": 9,
-        "ctr_proxy": 0.769
+        "ctr_proxy": 0.739
       },
       "VEzs8BkS5_0": {
         "font": "Anton",
@@ -410,7 +415,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T12:20:34Z",
         "views": 40,
-        "ctr_proxy": 0.286
+        "ctr_proxy": 0.292
       },
       "ZTMtdvXJP5E": {
         "font": "Bebas Neue",
@@ -420,7 +425,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-29T12:36:00Z",
         "views": 71,
-        "ctr_proxy": 0.513
+        "ctr_proxy": 0.524
       },
       "Smrckh59xK8": {
         "font": "Poppins Black",
@@ -450,7 +455,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T01:01:24Z",
         "views": 10,
-        "ctr_proxy": 0.889
+        "ctr_proxy": 0.853
       },
       "nOCipIXNA7I": {
         "font": "Oswald",
@@ -470,7 +475,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T09:05:20Z",
         "views": 4,
-        "ctr_proxy": 0.362
+        "ctr_proxy": 0.348
       },
       "1ka0J_1dVSI": {
         "font": "Anton",
@@ -480,7 +485,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-30T14:26:20Z",
         "views": 47,
-        "ctr_proxy": 0.352
+        "ctr_proxy": 0.359
       },
       "BEfh4twWOEg": {
         "font": "Poppins Black",
@@ -490,7 +495,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T03:08:41Z",
         "views": 15,
-        "ctr_proxy": 0.12
+        "ctr_proxy": 0.122
       },
       "UkqD6R2q9II": {
         "font": "Oswald",
@@ -500,7 +505,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T06:08:35Z",
         "views": 5,
-        "ctr_proxy": 0.037
+        "ctr_proxy": 0.038
       },
       "Q2A0jsTLS3E": {
         "font": "Lilita One",
@@ -510,7 +515,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-01T08:59:14Z",
         "views": 4,
-        "ctr_proxy": 0.374
+        "ctr_proxy": 0.359
       },
       "6BApYRltAkM": {
         "font": "Bangers",
@@ -520,7 +525,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-01T10:15:07Z",
         "views": 3,
-        "ctr_proxy": 0.025
+        "ctr_proxy": 0.026
       },
       "Fxvl2TA49kk": {
         "font": "Anton",
@@ -530,7 +535,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-01T18:10:11Z",
         "views": 2,
-        "ctr_proxy": 0.171
+        "ctr_proxy": 0.164
       },
       "KfuP_9HfjiI": {
         "font": "Bebas Neue",
@@ -569,8 +574,8 @@
         "topic": "Tales of Eternia Remastered Announcement & Retro Gaming Trends",
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T17:04:07Z",
-        "views": 70,
-        "ctr_proxy": 0.564
+        "views": 73,
+        "ctr_proxy": 0.598
       },
       "6mEkaIKHwbw": {
         "font": "Bangers",
@@ -580,7 +585,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-02T22:11:13Z",
         "views": 2,
-        "ctr_proxy": 0.18
+        "ctr_proxy": 0.172
       },
       "uPXCHaX6v3A": {
         "font": "Anton",
@@ -590,7 +595,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T03:06:54Z",
         "views": 11,
-        "ctr_proxy": 0.104
+        "ctr_proxy": 0.105
       },
       "cH0ndex0eTM": {
         "font": "Oswald",
@@ -600,7 +605,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T15:24:17Z",
         "views": 176,
-        "ctr_proxy": 1.568
+        "ctr_proxy": 1.586
       },
       "xfpE4vpyWes": {
         "font": "Bebas Neue",
@@ -610,7 +615,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T17:32:49Z",
         "views": 176,
-        "ctr_proxy": 1.529
+        "ctr_proxy": 1.549
       },
       "L9GM1D3tZjE": {
         "font": "Bangers",
@@ -649,8 +654,8 @@
         "topic": "Nvidia's AI Ban & Market Shift Analysis",
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T04:50:45Z",
-        "views": 154,
-        "ctr_proxy": 1.417
+        "views": 157,
+        "ctr_proxy": 1.458
       },
       "oS81u5gjH-c": {
         "font": "Bangers",
@@ -660,7 +665,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T10:53:38Z",
         "views": 162,
-        "ctr_proxy": 1.611
+        "ctr_proxy": 1.619
       },
       "R6lTqv3sh0U": {
         "font": "Poppins Black",
@@ -670,7 +675,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T21:13:29Z",
         "views": 176,
-        "ctr_proxy": 1.919
+        "ctr_proxy": 1.907
       },
       "eiH3s4wQODc": {
         "font": "Anton",
@@ -679,8 +684,8 @@
         "topic": "CoD Streamers, GTA 6 Refunds, and Nvidia Congressional Testimony",
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T22:46:33Z",
-        "views": 89,
-        "ctr_proxy": 1.002
+        "views": 106,
+        "ctr_proxy": 1.208
       },
       "rlKYztRqPyc": {
         "font": "Lilita One",
@@ -690,7 +695,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-05T01:35:35Z",
         "views": 1,
-        "ctr_proxy": 0.124
+        "ctr_proxy": 0.116
       },
       "eooh-CtH9Fk": {
         "font": "Bangers",
@@ -700,7 +705,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T03:06:34Z",
         "views": 154,
-        "ctr_proxy": 1.794
+        "ctr_proxy": 1.769
       },
       "gt4VTEGe2fA": {
         "font": "Lilita One",
@@ -710,7 +715,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-05T08:31:15Z",
         "views": 5,
-        "ctr_proxy": 0.716
+        "ctr_proxy": 0.654
       },
       "SqOPd8sHCFw": {
         "font": "Bebas Neue",
@@ -720,7 +725,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T12:38:39Z",
         "views": 71,
-        "ctr_proxy": 1.089
+        "ctr_proxy": 1.026
       },
       "sMhCLLLNC5M": {
         "font": "Poppins Black",
@@ -730,7 +735,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T20:55:01Z",
         "views": 0,
-        "ctr_proxy": null
+        "ctr_proxy": 0.0
       },
       "PpP7uh_z2Ss": {
         "font": "Anton",
@@ -741,10 +746,20 @@
         "uploaded_utc": "2026-12-05T22:31:09Z",
         "views": 0,
         "ctr_proxy": null
+      },
+      "3c-hiFzLEoc": {
+        "font": "Oswald",
+        "layout": "minimal_big_stat",
+        "accent": "red",
+        "topic": "Nvidia Probe & AI Crypto Security Warning Today",
+        "is_shorts": false,
+        "uploaded_utc": "2026-12-06T00:46:17Z",
+        "views": 0,
+        "ctr_proxy": null
       }
     }
   },
-  "last_updated_utc": "2026-12-05T22:28:11Z",
+  "last_updated_utc": "2026-12-06T00:34:28Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
