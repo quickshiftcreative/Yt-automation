@@ -1,29 +1,28 @@
-name: My automation YT - Quick Shift Creative (Gaming, GTA 6, AI & US News)
+name: My automation YT - Quick Shift Creative (Daily 2 Long + 4 Shorts Final)
 
 on:
   schedule:
-    # Balanced Weekly Mix: 2 Long Videos + 4 Shorts (Pre-scheduled 35m before US Peak ET)
-    - cron: '40 12 * * 1'  # Monday    8:15 AM EST -> SHORT: Breaking US Viral / Tech News
-    - cron: '40 15 * * 2'  # Tuesday  11:15 AM EST -> SHORT: GTA 6 Leaks, Gameplay & Reactions (#1)
-    - cron: '40 18 * * 3'  # Wednesday 2:15 PM EST -> LONG:  US Viral / Tech / Culture Deep Dive
-    - cron: '40 21 * * 4'  # Thursday  5:15 PM EST -> SHORT: Trending Game Spotlight
-    - cron: '40 15 * * 5'  # Friday   11:15 AM EST -> SHORT: GTA 6 Leaks, Gameplay & Reactions (#2)
-    - cron: '40 0 * * 6'   # Saturday  8:15 PM EST (Fri) -> LONG: AI & Automation Practical Tutorial
+    # DAILY 6 VIDEOS EVERY DAY (2 Long + 4 Shorts) — Pre-scheduled 35m before US Peak EST
+    - cron: '40 12 * * *'  # Daily  8:15 AM EST (6:45 PM IST)  -> SHORT #1: Gaming Creator Clip (#1)
+    - cron: '40 15 * * *'  # Daily 11:15 AM EST (9:45 PM IST)  -> SHORT #2: Breaking News Feed Short
+    - cron: '40 18 * * *'  # Daily  2:15 PM EST (12:45 AM IST) -> LONG  #1: Daily & Latest Viral News
+    - cron: '40 21 * * *'  # Daily  5:15 PM EST (3:45 AM IST)  -> SHORT #3: Gaming Creator Clip (#2)
+    - cron: '40 0 * * *'   # Daily  8:15 PM EST (6:45 AM IST)  -> LONG  #2: AI Tutorial (What AI Can Do)
+    - cron: '40 3 * * *'   # Daily 11:15 PM EST (9:45 AM IST)  -> SHORT #4: Gaming Creator Clip (#3)
 
   workflow_dispatch:
     inputs:
       video_slot:
-        description: 'Weekly Content Slot'
+        description: 'Content Slot'
         required: true
-        default: 'auto'
+        default: 'gaming_clip_short'
         type: choice
         options:
-          - auto
-          - gta6_short
-          - trending_game_short
-          - ai_tutorial_long
-          - news_long
+          - gaming_clip_short
           - news_short
+          - news_long
+          - ai_tutorial_long
+          - auto
       video_format:
         description: 'Video Format (Auto follows Slot)'
         required: true
@@ -34,7 +33,7 @@ on:
           - shorts
           - horizontal
       voice_style:
-        description: 'US Neural Voice Style'
+        description: 'US Neural Voice Style (For News & AI Tutorial slots)'
         required: true
         default: 'auto'
         type: choice
@@ -61,7 +60,7 @@ on:
           - 'false'
           - 'true'
       custom_topic:
-        description: 'Custom Topic (Leave blank for AI Trend Brain)'
+        description: 'Optional Game Filter (e.g. GTA 6, Valorant) or News/AI Topic'
         required: false
         default: ''
         type: string
@@ -88,13 +87,13 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
 
-      - name: Install & Upgrade Python Dependencies
+      - name: Install & Upgrade Python Dependencies (Including yt-dlp)
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install --upgrade edge-tts gTTS
+          pip install --upgrade edge-tts gTTS yt-dlp
 
-      - name: Configure Weekly Content Slot & Interactive Controls
+      - name: Configure Final Daily 2-Long + 4-Shorts Slot
         env:
           EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
@@ -107,40 +106,33 @@ jobs:
         run: |
           if [ "$EVENT_NAME" = "schedule" ]; then
             case "$EVENT_SCHEDULE" in
-              "40 12 * * 1")
+              "40 12 * * *")
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
+                echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
+                ;;
+              "40 15 * * *")
                 echo "VIDEO_SLOT=news_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
-              "40 15 * * 2")
-                echo "VIDEO_SLOT=gta6_short" >> $GITHUB_ENV
-                echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=gaming" >> $GITHUB_ENV
-                ;;
-              "40 18 * * 3")
+              "40 18 * * *")
                 echo "VIDEO_SLOT=news_long" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=horizontal" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
                 ;;
-              "40 21 * * 4")
-                echo "VIDEO_SLOT=trending_game_short" >> $GITHUB_ENV
+              "40 21 * * *")
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=gaming" >> $GITHUB_ENV
                 ;;
-              "40 15 * * 5")
-                echo "VIDEO_SLOT=gta6_short" >> $GITHUB_ENV
-                echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=gaming" >> $GITHUB_ENV
-                ;;
-              "40 0 * * 6")
+              "40 0 * * *")
                 echo "VIDEO_SLOT=ai_tutorial_long" >> $GITHUB_ENV
                 echo "VIDEO_FORMAT=horizontal" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=ai" >> $GITHUB_ENV
+                ;;
+              "40 3 * * *")
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
+                echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
                 ;;
               *)
-                echo "VIDEO_SLOT=auto" >> $GITHUB_ENV
-                echo "VIDEO_FORMAT=auto" >> $GITHUB_ENV
-                echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
+                echo "VIDEO_SLOT=gaming_clip_short" >> $GITHUB_ENV
+                echo "VIDEO_FORMAT=shorts" >> $GITHUB_ENV
                 ;;
             esac
             echo "VOICE_STYLE=auto" >> $GITHUB_ENV
@@ -150,9 +142,8 @@ jobs:
             echo "TELEGRAM_APPROVAL_TIMEOUT=0" >> $GITHUB_ENV
             echo "CUSTOM_TOPIC=" >> $GITHUB_ENV
           else
-            echo "VIDEO_SLOT=${IN_SLOT:-auto}" >> $GITHUB_ENV
+            echo "VIDEO_SLOT=${IN_SLOT:-gaming_clip_short}" >> $GITHUB_ENV
             echo "VIDEO_FORMAT=${IN_FORMAT:-auto}" >> $GITHUB_ENV
-            echo "NEWS_CATEGORY=auto" >> $GITHUB_ENV
             echo "VOICE_STYLE=${IN_VOICE:-auto}" >> $GITHUB_ENV
             echo "PRIVACY_STATUS=${IN_PRIVACY:-unlisted}" >> $GITHUB_ENV
             echo "SCHEDULE_LEAD_MINUTES=0" >> $GITHUB_ENV
@@ -161,7 +152,7 @@ jobs:
             echo "CUSTOM_TOPIC=${IN_TOPIC}" >> $GITHUB_ENV
           fi
 
-      - name: Run My automation YT (Quick Shift Creative - Pro)
+      - name: Run My automation YT (Quick Shift Creative - Daily 2 Long + 4 Shorts)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -173,8 +164,9 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_DLP_COOKIES_B64: ${{ secrets.YT_DLP_COOKIES_B64 }}
         run: |
-          echo "Active Slot -> Slot: $VIDEO_SLOT | Format: $VIDEO_FORMAT | Privacy: $PRIVACY_STATUS | WeeklyAudit: $WEEKLY_AUDIT"
+          echo "Active Daily Slot -> Slot: $VIDEO_SLOT | Format: $VIDEO_FORMAT | Privacy: $PRIVACY_STATUS"
           python main.py
 
       - name: Save video history & self-learning memory
