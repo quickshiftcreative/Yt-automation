@@ -93,13 +93,31 @@ def _setup_ytdlp_cookies(work_dir):
     return None
 
 
-def _ytdlp_base_args(cookie_path=None):
+def _ytdlp_client_profiles(cookie_path=None):
+    """Returns ordered (use_cookies, player_client) fallback profiles for reliable YouTube extraction."""
+    profiles = []
+    if cookie_path and os.path.exists(cookie_path):
+        profiles.extend([
+            (True, None),
+            (True, "tv,mweb,web_safari"),
+            (True, "web,tv"),
+        ])
+    profiles.extend([
+        (False, None),
+        (False, "android_vr,web"),
+    ])
+    return profiles
+
+
+def _ytdlp_base_args(cookie_path=None, player_client=None, use_cookies=True):
     args = [
         "yt-dlp",
         "--no-warnings",
-        "--extractor-args", "youtube:player_client=android_vr,ios,tv_embedded,web",
+        "--geo-bypass",
     ]
-    if cookie_path and os.path.exists(cookie_path):
+    if player_client:
+        args.extend(["--extractor-args", f"youtube:player_client={player_client}"])
+    if use_cookies and cookie_path and os.path.exists(cookie_path):
         args.extend(["--cookies", cookie_path])
     return args
 
@@ -259,37 +277,50 @@ def _parse_json3_transcript(json3_data):
 
 
 def _extract_video_intel_and_transcript(video_url, work_dir, cookie_path=None):
-    for old_sub in ("src_meta.en.json3", "src_meta.en-US.json3"):
-        p = os.path.join(work_dir, old_sub)
-        if os.path.exists(p):
-            os.remove(p)
+    last_err = None
+    for use_cookies, player_client in _ytdlp_client_profiles(cookie_path):
+        for old_sub in ("src_meta.en.json3", "src_meta.en-US.json3"):
+            p = os.path.join(work_dir, old_sub)
+            if os.path.exists(p):
+                os.remove(p)
 
-    info_cmd = _ytdlp_base_args(cookie_path) + [
-        "--dump-single-json",
-        "--write-auto-subs",
-        "--write-subs",
-        "--sub-langs", "en,en-US",
-        "--sub-format", "json3",
-        "--skip-download",
-        "-o", os.path.join(work_dir, "src_meta"),
-        video_url,
-    ]
-    raw = _run_cmd(info_cmd, timeout=55)
-    info = json.loads(raw)
+        info_cmd = _ytdlp_base_args(
+            cookie_path=cookie_path,
+            player_client=player_client,
+            use_cookies=use_cookies,
+        ) + [
+            "--dump-single-json",
+            "--write-auto-subs",
+            "--write-subs",
+            "--sub-langs", "en,en-US",
+            "--sub-format", "json3",
+            "--skip-download",
+            "-o", os.path.join(work_dir, "src_meta"),
+            video_url,
+        ]
+        try:
+            raw = _run_cmd(info_cmd, timeout=55)
+            info = json.loads(raw)
+        except Exception as e:
+            last_err = e
+            continue
 
-    transcript = []
-    for sub_ext in ("src_meta.en.json3", "src_meta.en-US.json3"):
-        sub_file = os.path.join(work_dir, sub_ext)
-        if os.path.exists(sub_file):
-            try:
-                with open(sub_file, "r", encoding="utf-8") as f:
-                    transcript = _parse_json3_transcript(json.load(f))
-                if transcript:
-                    break
-            except Exception:
-                pass
+        transcript = []
+        for sub_ext in ("src_meta.en.json3", "src_meta.en-US.json3"):
+            sub_file = os.path.join(work_dir, sub_ext)
+            if os.path.exists(sub_file):
+                try:
+                    with open(sub_file, "r", encoding="utf-8") as f:
+                        transcript = _parse_json3_transcript(json.load(f))
+                    if transcript:
+                        break
+                except Exception:
+                    pass
 
-    return info, transcript
+        print(f"[ClipEngine] Extracted via profile cookies={use_cookies}, client={player_client or 'default'}")
+        return info, transcript, (use_cookies, player_client)
+
+    raise RuntimeError(str(last_err or "Failed to extract video info"))
 
 
 def _build_candidate_windows(duration, heatmap, transcript, target_len=74.0):
@@ -687,7 +718,9 @@ def run_gaming_creator_clip_pipeline(youtube, work_dir, output_dir, topic_filter
         try:
             mode_lbl = "LIVE STREAM" if cand["is_live"] else "TOP VIDEO"
             print(f"[ClipEngine] Evaluating {mode_lbl} (Score {cand['momentum_score']}): '{cand['title'][:58]}' ({cand['creator_handle']})...")
-            info, transcript = _extract_video_intel_and_transcript(cand["url"], work_dir, cookie_path=cookie_path)
+            info, transcript, (win_cookies, win_client) = _extract_video_intel_and_transcript(
+                cand["url"], work_dir, cookie_path=cookie_path
+            )
 
             cand["view_count"] = int(info.get("view_count") or cand.get("view_count") or 0)
             cand["like_count"] = int(info.get("like_count") or 0)
@@ -703,20 +736,19 @@ def run_gaming_creator_clip_pipeline(youtube, work_dir, output_dir, topic_filter
             if is_live_stream:
                 live_win = [{"start": 0.0, "end": 74.0, "heatmap_score": 1.0, "snippet": f"LIVE STREAM: {cand['title']}"}]
                 ai_plan = _gemini_rate_and_select_clip(cand, live_win)
-                dl_cmd = _ytdlp_base_args(cookie_path) + [
+                dl_extra = [
                     "-f", "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
                     "--merge-output-format", "mp4",
                     "--download-sections", "*-90--15",
                     "-o", raw_cut,
                     cand["url"],
                 ]
-                _run_cmd(dl_cmd, timeout=160)
             else:
                 windows = _build_candidate_windows(dur, heatmap, transcript, target_len=74.0)
                 ai_plan = _gemini_rate_and_select_clip(cand, windows)
                 st = ai_plan["chosen_start"]
                 en = ai_plan["chosen_end"]
-                dl_cmd = _ytdlp_base_args(cookie_path) + [
+                dl_extra = [
                     "-f", "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
                     "--merge-output-format", "mp4",
                     "--download-sections", f"*{st}-{en}",
@@ -724,7 +756,30 @@ def run_gaming_creator_clip_pipeline(youtube, work_dir, output_dir, topic_filter
                     "-o", raw_cut,
                     cand["url"],
                 ]
-                _run_cmd(dl_cmd, timeout=160)
+
+            dl_profiles = [(win_cookies, win_client)] + [
+                p for p in _ytdlp_client_profiles(cookie_path) if p != (win_cookies, win_client)
+            ]
+            dl_err = None
+            for use_c, p_cli in dl_profiles:
+                try:
+                    if os.path.exists(raw_cut):
+                        os.remove(raw_cut)
+                    dl_cmd = _ytdlp_base_args(
+                        cookie_path=cookie_path,
+                        player_client=p_cli,
+                        use_cookies=use_c,
+                    ) + dl_extra
+                    _run_cmd(dl_cmd, timeout=160)
+                    if os.path.exists(raw_cut) and os.path.getsize(raw_cut) > 100000:
+                        dl_err = None
+                        break
+                except Exception as e:
+                    dl_err = e
+                    continue
+
+            if dl_err is not None:
+                raise dl_err
 
             if os.path.exists(raw_cut) and os.path.getsize(raw_cut) > 100000:
                 selected_clip_mp4 = raw_cut
