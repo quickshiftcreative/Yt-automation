@@ -87,12 +87,53 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
 
-      - name: Install & Upgrade Python Dependencies (Including yt-dlp Nightly)
+      - name: Install & Upgrade Python Dependencies (Including yt-dlp Patch)
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install --upgrade edge-tts gTTS
           pip install --upgrade --pre "yt-dlp[default]"
+          python - << 'EOF'
+          import pathlib, re
+          import yt_dlp.extractor.youtube as yt_mod
+
+          p = pathlib.Path(yt_mod.__file__)
+          lines = p.read_text(encoding="utf-8").splitlines(True)
+          out, i, patched = [], 0, 0
+          while i < len(lines):
+              m = re.match(r'^(\s*)def\s+\w+\s*\(', lines[i])
+              if m:
+                  base_indent = m.group(1)
+                  paren, sig_end = 0, i
+                  while sig_end < len(lines):
+                      paren += lines[sig_end].count('(') - lines[sig_end].count(')')
+                      if paren <= 0 and lines[sig_end].rstrip().endswith(':'):
+                          break
+                      sig_end += 1
+                  body_end, has_var = sig_end + 1, False
+                  while body_end < len(lines):
+                      bl = lines[body_end]
+                      if bl.strip() and not bl.startswith(base_indent + ' ') and not bl.startswith(base_indent + '\t'):
+                          break
+                      if 'new_player_ytcfg' in bl:
+                          has_var = True
+                      body_end += 1
+                  out.extend(lines[i:sig_end + 1])
+                  if has_var:
+                      body_indent = base_indent + '    '
+                      for k in range(sig_end + 1, body_end):
+                          if lines[k].strip():
+                              body_indent = re.match(r'^(\s*)', lines[k]).group(1)
+                              break
+                      out.append(f'{body_indent}new_player_ytcfg = {{}}\n')
+                      patched += 1
+                  i = sig_end + 1
+              else:
+                  out.append(lines[i])
+                  i += 1
+          p.write_text(''.join(out), encoding='utf-8')
+          print(f'Patched {patched} function(s) in yt-dlp youtube extractor')
+          EOF
 
       - name: Configure Final Daily 2-Long + 4-Shorts Slot
         env:
