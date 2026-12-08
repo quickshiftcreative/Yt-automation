@@ -8,7 +8,7 @@ on:
     - cron: '40 18 * * *'  # Daily  2:15 PM EST (12:45 AM IST) -> LONG  #1: Daily & Latest Viral News
     - cron: '40 21 * * *'  # Daily  5:15 PM EST (3:45 AM IST)  -> SHORT #3: Gaming Creator Clip (#2)
     - cron: '40 0 * * *'   # Daily  8:15 PM EST (6:45 AM IST)  -> LONG  #2: AI Tutorial (What AI Can Do)
-    - cron: '40 3 * * *'   # Daily 11:15 PM EST (9:45 AM IST)  -> SHORT #4: Gaming Creator Clip (#3)
+    - cron: '40 3 * * *'   # Daily 11:15 PM EST (9:45 AM IST) -> SHORT #4: Gaming Creator Clip (#3)
 
   workflow_dispatch:
     inputs:
@@ -87,11 +87,12 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
 
-      - name: Install & Upgrade Python Dependencies (Including yt-dlp)
+      - name: Install & Upgrade Python Dependencies (Including yt-dlp Nightly)
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install --upgrade edge-tts gTTS yt-dlp
+          pip install --upgrade edge-tts gTTS
+          pip install --upgrade --pre "yt-dlp[default]"
 
       - name: Configure Final Daily 2-Long + 4-Shorts Slot
         env:
