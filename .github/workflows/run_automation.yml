@@ -121,15 +121,18 @@ jobs:
                       uses = any(isinstance(n, ast.Name) and n.id == "new_player_ytcfg" for n in ast.walk(node))
                       if not uses:
                           continue
-                      target = node.body[0]
-                      if (
-                          isinstance(target, ast.Expr)
-                          and isinstance(target.value, ast.Constant)
-                          and isinstance(target.value.value, str)
-                          and len(node.body) > 1
-                      ):
-                          target = node.body[1]
-                      if target.lineno <= node.lineno:
+                      target = None
+                      for stmt in node.body:
+                          is_doc = (
+                              isinstance(stmt, ast.Expr)
+                              and isinstance(stmt.value, ast.Constant)
+                              and isinstance(stmt.value.value, str)
+                          )
+                          if is_doc or isinstance(stmt, (ast.Global, ast.Nonlocal)):
+                              continue
+                          target = stmt
+                          break
+                      if target is None or target.lineno <= node.lineno:
                           continue
                       tline = min([target.lineno] + [d.lineno for d in getattr(target, "decorator_list", [])])
                       idx = tline - 1
