@@ -534,6 +534,14 @@
       "momentum_score": 93331.66,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "[AI Workflow Guide] Free AI tools that replace expensive software step by step",
+      "title": "Free AI Tools That Replace Expensive Software Step By Step",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "NU81jbrzjyk",
+      "published_at": "2026-12-09T12:08:26.346020+00:00"
     }
   ]
 }
