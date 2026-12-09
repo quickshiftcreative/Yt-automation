@@ -504,6 +504,21 @@
       "slot": "news_long",
       "video_id": "FccCJDqckkk",
       "published_at": "2026-12-09T04:07:46.835483+00:00"
+    },
+    {
+      "topic": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
+      "title": "IShowSpeed Loses His Mind Playing GTA 6! 🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "wfEOrlyrfDo",
+      "published_at": "2026-12-09T04:53:53.726639+00:00",
+      "source_video_id": "hwSg39yIBGU",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 124612.04,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }

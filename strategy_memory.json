@@ -1,6 +1,6 @@
 {
   "shorts_score": 72.29,
-  "long_score": 3.47,
+  "long_score": 2.87,
   "winning_topics": [
     "The 8 Steps To Make GTA 6 Vault Heists Easy",
     "Nvidia & TSMC's Massive AI Play: Best Stocks to Buy Now? \ud83d\udea8",
@@ -15,7 +15,7 @@
   "winning_title_patterns": [
     "specific_number",
     "curiosity_question",
-    "curiosity_contrast"
+    "direct_statement"
   ],
   "winning_keywords": [
     "gta 5 create story",
@@ -33,60 +33,61 @@
     "@QuickShiftCreative: Are we looking at a permanent gameplay shift or just pure hype? Drop 1 for real strategy, 2 for pure hype, and let's deb"
   ],
   "healed_video_ids": [
-    "PpP7uh_z2Ss",
-    "ctijROxskI8",
-    "EtZKD_iKxKs",
-    "SqOPd8sHCFw",
-    "gNW_8YFbauo",
-    "RKtHQ7yMBjg",
-    "L9GM1D3tZjE",
-    "BEfh4twWOEg",
-    "5XyBhlWkbIQ",
-    "rkJDper6Tv0",
-    "syyjfNtywQU",
-    "sMhCLLLNC5M",
-    "uPXCHaX6v3A",
-    "D2L6UvCEnU0",
-    "cGp92koOp_A",
-    "qXLt3KBlrnM",
-    "vrJjqMOFDDg",
-    "4iMi3mW0qy8",
-    "Fxvl2TA49kk",
-    "_786MbN2A1E",
+    "6mEkaIKHwbw",
+    "6sg1g72WpBI",
     "0hl8Zs8c_wk",
-    "VEzs8BkS5_0",
-    "Q2A0jsTLS3E",
-    "R6lTqv3sh0U",
-    "gt4VTEGe2fA",
+    "syyjfNtywQU",
     "vrOdU9BBemg",
-    "8VFUrSpEdmY",
-    "eiH3s4wQODc",
-    "vz_JK9KKjfU",
+    "_786MbN2A1E",
+    "ysi9Vb_ieE8",
+    "SqOPd8sHCFw",
+    "rkJDper6Tv0",
+    "Fxvl2TA49kk",
+    "Smrckh59xK8",
+    "uPXCHaX6v3A",
+    "nOCipIXNA7I",
+    "dYRXflwqBKs",
+    "L9GM1D3tZjE",
+    "uQ4coYqSoLs",
+    "5XyBhlWkbIQ",
+    "4iMi3mW0qy8",
     "xfpE4vpyWes",
+    "cGp92koOp_A",
+    "rb0izYGOOko",
+    "RKtHQ7yMBjg",
     "ePYZHC08sk0",
     "Tr-xr0_dIoY",
-    "1ka0J_1dVSI",
+    "gt4VTEGe2fA",
+    "sMhCLLLNC5M",
+    "gNW_8YFbauo",
+    "BEfh4twWOEg",
+    "vrJjqMOFDDg",
+    "ctijROxskI8",
+    "R6lTqv3sh0U",
     "6BApYRltAkM",
-    "rb0izYGOOko",
-    "tNXreSGg6ls",
-    "3c-hiFzLEoc",
-    "dYRXflwqBKs",
-    "gotFG5EQ-Fk",
-    "xUrIq5bk_4A",
-    "bJp6KeMsY4A",
-    "nNJ0j6s_c-Y",
-    "UkqD6R2q9II",
-    "ysi9Vb_ieE8",
-    "Smrckh59xK8",
     "KfuP_9HfjiI",
-    "5GIkCYSyTP0",
+    "EtZKD_iKxKs",
+    "xUrIq5bk_4A",
     "ISO3ghvL4A8",
-    "nOCipIXNA7I",
+    "vz_JK9KKjfU",
+    "bJp6KeMsY4A",
+    "5GIkCYSyTP0",
+    "s4WF1L3dDQg",
+    "8VFUrSpEdmY",
+    "nNJ0j6s_c-Y",
+    "ZTMtdvXJP5E",
+    "tNXreSGg6ls",
+    "gotFG5EQ-Fk",
+    "VEzs8BkS5_0",
+    "eiH3s4wQODc",
+    "1ka0J_1dVSI",
+    "UkqD6R2q9II",
+    "D2L6UvCEnU0",
+    "3c-hiFzLEoc",
+    "Q2A0jsTLS3E",
     "rlKYztRqPyc",
-    "6sg1g72WpBI",
-    "uQ4coYqSoLs",
-    "6mEkaIKHwbw",
-    "ZTMtdvXJP5E"
+    "PpP7uh_z2Ss",
+    "qXLt3KBlrnM"
   ],
   "seo_heal_history": {
     "_786MbN2A1E": {
@@ -112,6 +113,12 @@
       "last_healed_utc": "2026-12-09T03:57:38Z",
       "views_at_heal": 0,
       "diagnosis": "The video stalled because the original title lacked exact-match US search intent and the description failed to front-load high-volume keywor"
+    },
+    "s4WF1L3dDQg": {
+      "count": 1,
+      "last_healed_utc": "2026-12-09T04:49:32Z",
+      "views_at_heal": 4,
+      "diagnosis": "The video stalled because the title lacked a high-intent curiosity hook and exact-match US search terms like 'nvidia scandal' while the desc"
     }
   },
   "last_weekly_audit_utc": "2026-12-07T19:46:52Z",
@@ -150,37 +157,37 @@
       "15": {
         "count": 1,
         "avg_views": 181.0,
-        "avg_reach": 392.34
+        "avg_reach": 387.49
       },
       "12": {
         "count": 1,
         "avg_views": 4.0,
-        "avg_reach": 6.99
+        "avg_reach": 6.91
       },
       "23": {
         "count": 8,
         "avg_views": 52.2,
-        "avg_reach": 68.83
+        "avg_reach": 68.55
       },
       "22": {
         "count": 3,
         "avg_views": 119.0,
-        "avg_reach": 156.78
+        "avg_reach": 156.11
       },
       "19": {
         "count": 7,
         "avg_views": 85.6,
-        "avg_reach": 100.93
+        "avg_reach": 100.61
       },
       "8": {
         "count": 4,
         "avg_views": 112.2,
-        "avg_reach": 143.43
+        "avg_reach": 142.93
       },
       "0": {
         "count": 1,
         "avg_views": 168.0,
-        "avg_reach": 191.26
+        "avg_reach": 190.8
       },
       "18": {
         "count": 1,
@@ -190,22 +197,22 @@
       "16": {
         "count": 1,
         "avg_views": 176.0,
-        "avg_reach": 187.56
+        "avg_reach": 187.16
       },
       "13": {
         "count": 3,
         "avg_views": 41.0,
-        "avg_reach": 42.06
+        "avg_reach": 42.01
       },
       "9": {
         "count": 1,
         "avg_views": 3.0,
-        "avg_reach": 5.49
+        "avg_reach": 5.48
       },
       "1": {
         "count": 1,
         "avg_views": 5.0,
-        "avg_reach": 4.74
+        "avg_reach": 4.73
       },
       "21": {
         "count": 1,
@@ -215,29 +222,34 @@
       "11": {
         "count": 2,
         "avg_views": 22.5,
-        "avg_reach": 24.78
+        "avg_reach": 24.75
       }
     },
     "long": {
+      "23": {
+        "count": 1,
+        "avg_views": 0.0,
+        "avg_reach": 0.0
+      },
       "10": {
         "count": 4,
         "avg_views": 3.2,
-        "avg_reach": 5.2
+        "avg_reach": 5.19
       },
       "20": {
         "count": 4,
         "avg_views": 4.5,
-        "avg_reach": 8.17
+        "avg_reach": 8.14
       },
       "4": {
         "count": 2,
         "avg_views": 4.5,
-        "avg_reach": 6.43
+        "avg_reach": 6.42
       },
       "21": {
-        "count": 3,
-        "avg_views": 3.3,
-        "avg_reach": 5.02
+        "count": 2,
+        "avg_views": 0.5,
+        "avg_reach": 0.58
       },
       "17": {
         "count": 1,
@@ -264,58 +276,58 @@
     "target_videos": 50,
     "total_recorded": 55,
     "winning_font": "Bebas Neue",
-    "winning_layout": "minimal_big_stat",
+    "winning_layout": "mrbeast_top_boom",
     "font_stats": {
       "Bangers": {
         "count": 14,
-        "avg_ctr_proxy": 1.004,
+        "avg_ctr_proxy": 1.003,
         "avg_views": 108.2
       },
       "Poppins Black": {
         "count": 8,
-        "avg_ctr_proxy": 0.743,
+        "avg_ctr_proxy": 0.742,
         "avg_views": 60.9
       },
       "Oswald": {
         "count": 8,
-        "avg_ctr_proxy": 0.508,
+        "avg_ctr_proxy": 0.507,
         "avg_views": 35.5
       },
       "Bebas Neue": {
-        "count": 8,
-        "avg_ctr_proxy": 1.16,
-        "avg_views": 122.4
+        "count": 9,
+        "avg_ctr_proxy": 1.03,
+        "avg_views": 108.8
       },
       "Anton": {
         "count": 8,
-        "avg_ctr_proxy": 0.64,
+        "avg_ctr_proxy": 0.639,
         "avg_views": 58.6
       },
       "Lilita One": {
         "count": 8,
-        "avg_ctr_proxy": 0.572,
+        "avg_ctr_proxy": 0.571,
         "avg_views": 21.0
       }
     },
     "layout_stats": {
       "upper_left_hero": {
         "count": 10,
-        "avg_ctr_proxy": 0.597,
+        "avg_ctr_proxy": 0.596,
         "avg_views": 44.9
       },
       "minimal_big_stat": {
-        "count": 20,
-        "avg_ctr_proxy": 0.712,
-        "avg_views": 59.1
+        "count": 21,
+        "avg_ctr_proxy": 0.677,
+        "avg_views": 56.3
       },
       "split_vs_drama": {
         "count": 10,
-        "avg_ctr_proxy": 0.492,
+        "avg_ctr_proxy": 0.491,
         "avg_views": 35.3
       },
       "mrbeast_top_boom": {
         "count": 9,
-        "avg_ctr_proxy": 0.705,
+        "avg_ctr_proxy": 0.704,
         "avg_views": 49.4
       }
     },
@@ -418,7 +430,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-28T08:33:49Z",
         "views": 9,
-        "ctr_proxy": 1.157
+        "ctr_proxy": 1.156
       },
       "VEzs8BkS5_0": {
         "font": "Anton",
@@ -428,7 +440,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-28T12:20:34Z",
         "views": 40,
-        "ctr_proxy": 0.369
+        "ctr_proxy": 0.368
       },
       "ZTMtdvXJP5E": {
         "font": "Bebas Neue",
@@ -438,7 +450,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-11-29T12:36:00Z",
         "views": 71,
-        "ctr_proxy": 0.657
+        "ctr_proxy": 0.656
       },
       "Smrckh59xK8": {
         "font": "Poppins Black",
@@ -468,7 +480,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-11-30T01:01:24Z",
         "views": 10,
-        "ctr_proxy": 1.304
+        "ctr_proxy": 1.303
       },
       "nOCipIXNA7I": {
         "font": "Oswald",
@@ -568,7 +580,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T11:20:12Z",
         "views": 3,
-        "ctr_proxy": 0.032
+        "ctr_proxy": 0.031
       },
       "0hl8Zs8c_wk": {
         "font": "Bebas Neue",
@@ -588,7 +600,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-02T17:04:07Z",
         "views": 78,
-        "ctr_proxy": 0.751
+        "ctr_proxy": 0.75
       },
       "6mEkaIKHwbw": {
         "font": "Bangers",
@@ -618,7 +630,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T15:24:17Z",
         "views": 176,
-        "ctr_proxy": 1.749
+        "ctr_proxy": 1.747
       },
       "xfpE4vpyWes": {
         "font": "Bebas Neue",
@@ -628,7 +640,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-03T17:32:49Z",
         "views": 176,
-        "ctr_proxy": 1.731
+        "ctr_proxy": 1.73
       },
       "L9GM1D3tZjE": {
         "font": "Bangers",
@@ -668,7 +680,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T04:50:45Z",
         "views": 168,
-        "ctr_proxy": 1.682
+        "ctr_proxy": 1.68
       },
       "oS81u5gjH-c": {
         "font": "Bangers",
@@ -678,7 +690,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T10:53:38Z",
         "views": 170,
-        "ctr_proxy": 1.744
+        "ctr_proxy": 1.741
       },
       "R6lTqv3sh0U": {
         "font": "Poppins Black",
@@ -688,7 +700,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T21:13:29Z",
         "views": 176,
-        "ctr_proxy": 1.811
+        "ctr_proxy": 1.808
       },
       "eiH3s4wQODc": {
         "font": "Anton",
@@ -698,7 +710,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-04T22:46:33Z",
         "views": 142,
-        "ctr_proxy": 1.471
+        "ctr_proxy": 1.469
       },
       "rlKYztRqPyc": {
         "font": "Lilita One",
@@ -718,7 +730,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T03:06:34Z",
         "views": 157,
-        "ctr_proxy": 1.628
+        "ctr_proxy": 1.625
       },
       "gt4VTEGe2fA": {
         "font": "Lilita One",
@@ -728,7 +740,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-05T08:31:15Z",
         "views": 5,
-        "ctr_proxy": 0.67
+        "ctr_proxy": 0.669
       },
       "SqOPd8sHCFw": {
         "font": "Bebas Neue",
@@ -738,7 +750,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T12:38:39Z",
         "views": 211,
-        "ctr_proxy": 2.221
+        "ctr_proxy": 2.218
       },
       "sMhCLLLNC5M": {
         "font": "Poppins Black",
@@ -748,7 +760,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T20:55:01Z",
         "views": 141,
-        "ctr_proxy": 1.512
+        "ctr_proxy": 1.509
       },
       "PpP7uh_z2Ss": {
         "font": "Anton",
@@ -758,7 +770,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-05T22:31:09Z",
         "views": 177,
-        "ctr_proxy": 1.929
+        "ctr_proxy": 1.924
       },
       "3c-hiFzLEoc": {
         "font": "Oswald",
@@ -768,7 +780,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-06T00:46:17Z",
         "views": 2,
-        "ctr_proxy": 0.275
+        "ctr_proxy": 0.274
       },
       "D2L6UvCEnU0": {
         "font": "Lilita One",
@@ -778,7 +790,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-06T02:47:51Z",
         "views": 109,
-        "ctr_proxy": 1.181
+        "ctr_proxy": 1.178
       },
       "_786MbN2A1E": {
         "font": "Poppins Black",
@@ -798,7 +810,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-06T12:38:19Z",
         "views": 65,
-        "ctr_proxy": 0.723
+        "ctr_proxy": 0.721
       },
       "gNW_8YFbauo": {
         "font": "Bangers",
@@ -808,7 +820,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-06T20:56:49Z",
         "views": 38,
-        "ctr_proxy": 0.447
+        "ctr_proxy": 0.445
       },
       "syyjfNtywQU": {
         "font": "Anton",
@@ -818,7 +830,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-06T22:31:24Z",
         "views": 24,
-        "ctr_proxy": 0.278
+        "ctr_proxy": 0.277
       },
       "5XyBhlWkbIQ": {
         "font": "Bangers",
@@ -828,7 +840,7 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-07T00:55:02Z",
         "views": 4,
-        "ctr_proxy": 0.652
+        "ctr_proxy": 0.649
       },
       "gotFG5EQ-Fk": {
         "font": "Bebas Neue",
@@ -838,7 +850,7 @@
         "is_shorts": true,
         "uploaded_utc": "2026-12-07T02:56:13Z",
         "views": 76,
-        "ctr_proxy": 0.898
+        "ctr_proxy": 0.894
       },
       "ctijROxskI8": {
         "font": "Bangers",
@@ -868,11 +880,11 @@
         "is_shorts": false,
         "uploaded_utc": "2026-12-09T04:07:46Z",
         "views": 0,
-        "ctr_proxy": null
+        "ctr_proxy": 0.0
       }
     }
   },
-  "last_updated_utc": "2026-12-09T03:57:37Z",
+  "last_updated_utc": "2026-12-09T04:49:31Z",
   "updated_at": "2026-11-26T13:07:26.249931+00:00",
   "preferred_format": "auto",
   "notes": "Self-learning engine initialized for Quick Shift Creative."
