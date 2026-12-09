@@ -81,12 +81,15 @@ def _normalize_handle(handle, fallback_name="Creator"):
 def _setup_ytdlp_cookies(work_dir):
     b64 = os.getenv("YT_DLP_COOKIES_B64", "").strip()
     if not b64:
+        print("[ClipEngine] YT_DLP_COOKIES_B64 secret empty hai!")
         return None
     try:
         cookie_path = os.path.join(work_dir, "yt_cookies.txt")
         with open(cookie_path, "wb") as f:
             f.write(base64.b64decode(b64))
-        if os.path.getsize(cookie_path) > 50:
+        size = os.path.getsize(cookie_path)
+        print(f"[ClipEngine] Cookies loaded successfully ({size} bytes)")
+        if size > 50:
             return cookie_path
     except Exception as e:
         print(f"[ClipEngine] Cookie decode warning: {e}")
@@ -114,6 +117,7 @@ def _ytdlp_base_args(cookie_path=None, player_client=None, use_cookies=True):
         "yt-dlp",
         "--no-warnings",
         "--geo-bypass",
+        "--js-runtimes", "node",
     ]
     if player_client:
         args.extend(["--extractor-args", f"youtube:player_client={player_client}"])
@@ -302,6 +306,7 @@ def _extract_video_intel_and_transcript(video_url, work_dir, cookie_path=None):
             raw = _run_cmd(info_cmd, timeout=55)
             info = json.loads(raw)
         except Exception as e:
+            print(f"[ClipEngine] Profile (cookies={use_cookies}, client={player_client or 'default'}) failed: {str(e)[:250]}")
             last_err = e
             continue
 
