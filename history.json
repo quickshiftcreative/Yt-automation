@@ -596,6 +596,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "haI-ILMiHQA",
       "published_at": "2026-12-10T14:59:32.806661+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 Hangzhou (English Subtitles)",
+      "title": "IShowSpeed's Crazy IRL Stream Moment in China! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "8EM5kFM5hpg",
+      "published_at": "2026-12-10T19:03:36.254209+00:00",
+      "source_video_id": "DsT5ukdmwcs",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 39945.5,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
