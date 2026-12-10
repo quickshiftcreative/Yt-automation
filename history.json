@@ -588,6 +588,14 @@
       "slot": "news_long",
       "video_id": "aUknKr4j7Rw",
       "published_at": "2026-12-10T08:07:19.123977+00:00"
+    },
+    {
+      "topic": "[AI Workflow Guide] Real things you can automate with AI right now to save 10 hours a week",
+      "title": "Real Things You Can Automate With AI Right Now To Save 10 Hours A Week",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "haI-ILMiHQA",
+      "published_at": "2026-12-10T14:59:32.806661+00:00"
     }
   ]
 }
