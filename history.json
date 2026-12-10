@@ -557,6 +557,21 @@
       "momentum_score": 54736.02,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "I RACED USAIN BOLT!",
+      "title": "IShowSpeed actually raced Usain Bolt?! ⚡🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "LlOB4Ng1WUk",
+      "published_at": "2026-12-10T03:37:16.119379+00:00",
+      "source_video_id": "PHSsdHu2Er0",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 44155.34,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
