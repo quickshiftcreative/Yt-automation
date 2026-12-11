@@ -642,6 +642,21 @@
       "slot": "news_long",
       "video_id": "JP-Z1qUlwGM",
       "published_at": "2026-12-11T09:36:16.500495+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 Shanghai",
+      "title": "IShowSpeed's Craziest China IRL Stream Moment! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "-ipPI0lSZ-0",
+      "published_at": "2026-12-11T11:15:49.782169+00:00",
+      "source_video_id": "FWJVFJXMqPU",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 37748.98,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
