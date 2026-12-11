@@ -665,6 +665,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "a_Kx0y3pLAM",
       "published_at": "2026-12-11T15:56:11.697878+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 GUANGZHOU (English Subtitles)",
+      "title": "IShowSpeed's Craziest Moment in China! 🇨🇳 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "_PM_JRPnvoU",
+      "published_at": "2026-12-11T20:11:40.190510+00:00",
+      "source_video_id": "MAkZ9PbEpWI",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 29429.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
