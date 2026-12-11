@@ -657,6 +657,14 @@
       "momentum_score": 37748.98,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "[AI Workflow Guide] How creators and businesses automate video, research, and emails with AI",
+      "title": "How to build automated AI agents for daily work with zero coding",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "a_Kx0y3pLAM",
+      "published_at": "2026-12-11T15:56:11.697878+00:00"
     }
   ]
 }
