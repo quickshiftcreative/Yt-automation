@@ -696,6 +696,21 @@
       "slot": "news_long",
       "video_id": "MJU7L3ezkQ8",
       "published_at": "2026-12-12T10:07:30.578746+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 SHENZHEN (English Subtitles)",
+      "title": "IShowSpeed's CRAZY Moments on the Streets of Shenzhen! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "07J3VFeJ_7k",
+      "published_at": "2026-12-12T11:36:30.543738+00:00",
+      "source_video_id": "iqaqNA77Vj0",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 29684.44,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
