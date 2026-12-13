@@ -742,6 +742,14 @@
       "slot": "news_short",
       "video_id": "p8PmLBNaN50",
       "published_at": "2026-12-13T06:08:35.870602+00:00"
+    },
+    {
+      "topic": "donald trump jacky liang",
+      "title": "Donald Trump Jacky Liang Meeting Sparks New US Policy Debate",
+      "category": "tech",
+      "slot": "news_long",
+      "video_id": "pCrvpndViS0",
+      "published_at": "2026-12-13T07:53:28.500208+00:00"
     }
   ]
 }
