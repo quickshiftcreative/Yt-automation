@@ -750,6 +750,14 @@
       "slot": "news_long",
       "video_id": "pCrvpndViS0",
       "published_at": "2026-12-13T07:53:28.500208+00:00"
+    },
+    {
+      "topic": "Zapier opens agent-built Zaps that run after chat closes and zapier zaps tutorial",
+      "title": "Build AI Zaps That Run While You Sleep (Step-by-Step Tutorial)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "02yZ3iIZR_k",
+      "published_at": "2026-12-13T14:00:28.035408+00:00"
     }
   ]
 }
