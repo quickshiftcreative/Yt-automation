@@ -719,6 +719,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "G5iShtKEXug",
       "published_at": "2026-12-12T15:14:21.406811+00:00"
+    },
+    {
+      "topic": "Beating Steam’s Most Refunded Game",
+      "title": "Ludwig Plays Steam's Most Refunded Game! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "5UGeUFkhiYU",
+      "published_at": "2026-12-13T04:57:19.749920+00:00",
+      "source_video_id": "YPN3z6zqPZg",
+      "creator_handle": "@ludwig",
+      "detected_game": "STEAM",
+      "was_live": false,
+      "momentum_score": 26643.56,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
