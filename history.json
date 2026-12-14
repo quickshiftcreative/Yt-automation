@@ -812,6 +812,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "CX3lfErzN7U",
       "published_at": "2026-12-14T15:07:24.789819+00:00"
+    },
+    {
+      "topic": "irl stream in China 🇨🇳 Gaodang Thousand Year Buyi Village",
+      "title": "IShowSpeed's Craziest Moment in China! 🇨🇳 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "YXhcDXuFDeE",
+      "published_at": "2026-12-14T20:08:59.482746+00:00",
+      "source_video_id": "lKowgSsx8PY",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 14781.98,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
