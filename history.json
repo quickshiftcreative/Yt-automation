@@ -858,6 +858,21 @@
       "slot": "news_long",
       "video_id": "kgupeazKds0",
       "published_at": "2026-12-15T14:38:08.397499+00:00"
+    },
+    {
+      "topic": "Tik Tok Auction Scams Are Wild",
+      "title": "MoistCr1TiKaL's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "U-OSzJJO0LM",
+      "published_at": "2026-12-15T15:49:12.840353+00:00",
+      "source_video_id": "mNEOrRO-RUo",
+      "creator_handle": "@penguinz0",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 13260.95,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
