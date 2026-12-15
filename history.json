@@ -881,6 +881,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "y8AWcScb9M0",
       "published_at": "2026-12-15T20:02:59.299134+00:00"
+    },
+    {
+      "topic": "They Were Too Dumb For My Game Show",
+      "title": "Ludwig's Game Show Went Completely Wrong #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "oykrjwV2BVA",
+      "published_at": "2026-12-15T23:52:56.344642+00:00",
+      "source_video_id": "yolv2WjDRak",
+      "creator_handle": "@ludwig",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12865.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
