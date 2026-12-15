@@ -873,6 +873,14 @@
       "momentum_score": 13260.95,
       "clip_duration_sec": 74.0,
       "clip_rating": 86
+    },
+    {
+      "topic": "How native AI workflows are replacing glue code in 2027",
+      "title": "Stop Writing Glue Code: Native AI Workflows Explained (Exclusive News)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "y8AWcScb9M0",
+      "published_at": "2026-12-15T20:02:59.299134+00:00"
     }
   ]
 }
