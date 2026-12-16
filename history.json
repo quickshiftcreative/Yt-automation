@@ -896,6 +896,21 @@
       "momentum_score": 12865.97,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "She Tried a Pokemon Scam",
+      "title": "She Tried The Worst Pokemon Scam Ever... #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "kPzBlbNOYz4",
+      "published_at": "2026-12-16T06:11:41.456330+00:00",
+      "source_video_id": "cRKk9sWEYng",
+      "creator_handle": "@penguinz0",
+      "detected_game": "POKEMON CARDS",
+      "was_live": false,
+      "momentum_score": 13260.95,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 91
     }
   ]
 }
