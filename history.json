@@ -927,6 +927,14 @@
       "slot": "news_long",
       "video_id": "18l1BxbX96g",
       "published_at": "2026-12-16T09:00:22.513686+00:00"
+    },
+    {
+      "topic": "Anthropic Has 43,000 Claude AI Agents Outnumbering Employees by 8 to 1",
+      "title": "Anthropic Has 43,000 Claude AI Agents: The Ultimate Automation Workflow Tutorial",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "WkcxOvNrjXE",
+      "published_at": "2026-12-16T12:02:50.991358+00:00"
     }
   ]
 }
