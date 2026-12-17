@@ -966,6 +966,21 @@
       "slot": "news_long",
       "video_id": "hzw47Doj0Bc",
       "published_at": "2026-12-17T00:44:32.954640+00:00"
+    },
+    {
+      "topic": "Giving Chat $10,000 To Decorate My Friend's Apartment",
+      "title": "Ludwig Lets Chat Decorate His Friend's Apartment! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "E13fFqynLwE",
+      "published_at": "2026-12-17T01:59:37.631306+00:00",
+      "source_video_id": "vPPUoLmDCC4",
+      "creator_handle": "@ludwig",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12865.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
