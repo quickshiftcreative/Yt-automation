@@ -1043,6 +1043,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "r_FPLh01R9Q",
       "published_at": "2026-12-18T06:04:39.502287+00:00"
+    },
+    {
+      "topic": "irl stream in Hong Kong 🇭🇰 (English Subtitles)",
+      "title": "IShowSpeed Loses Control in Hong Kong! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "KTuk90ogQMU",
+      "published_at": "2026-12-18T10:06:12.359509+00:00",
+      "source_video_id": "LZEDt3dFEs8",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 19558.66,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
