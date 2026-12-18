@@ -1058,6 +1058,21 @@
       "momentum_score": 19558.66,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "Avengers Doomsday is Horrible",
+      "title": "MoistCr1TiKaL Lost His Mind Over Avengers Doomsday #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "GP5XFPIB7pY",
+      "published_at": "2026-12-18T17:56:44.627556+00:00",
+      "source_video_id": "mqOUti4GRsE",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 18592.21,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 94
     }
   ]
 }
