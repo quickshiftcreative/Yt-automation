@@ -1020,6 +1020,21 @@
       "slot": "news_long",
       "video_id": "n_gS4o7aj3g",
       "published_at": "2026-12-17T22:42:30.938252+00:00"
+    },
+    {
+      "topic": "I Went Undercover as Spiderman For Halloween!",
+      "title": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "oMSXt9639NY",
+      "published_at": "2026-12-18T01:06:30.666641+00:00",
+      "source_video_id": "mskEXYqt9ak",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 12464.35,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
