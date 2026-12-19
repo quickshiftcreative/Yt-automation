@@ -1097,6 +1097,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "x5M-a83sKBA",
       "published_at": "2026-12-19T05:55:06.588040+00:00"
+    },
+    {
+      "topic": "Come On",
+      "title": "MoistCr1TiKaL loses his mind over this moment #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "kdIyHfKvTLY",
+      "published_at": "2026-12-19T09:41:50.855389+00:00",
+      "source_video_id": "wH-eein0PzY",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12464.35,
+      "clip_duration_sec": 60.0,
+      "clip_rating": 88
     }
   ]
 }
