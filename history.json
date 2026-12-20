@@ -1143,6 +1143,14 @@
       "slot": "news_long",
       "video_id": "wX0Ekb63MLw",
       "published_at": "2026-12-19T21:52:26.115375+00:00"
+    },
+    {
+      "topic": "I stopped using AI chatbots after moving to an AI folder structure method",
+      "title": "I Stopped Using AI Chatbots After Moving To This Folder System",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "3GQasnoy_S4",
+      "published_at": "2026-12-20T05:46:47.313457+00:00"
     }
   ]
 }
