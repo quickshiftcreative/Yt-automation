@@ -1151,6 +1151,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "3GQasnoy_S4",
       "published_at": "2026-12-20T05:46:47.313457+00:00"
+    },
+    {
+      "topic": "irl stream in Japan 🇯🇵 MORIOKA (English Subtitles)",
+      "title": "IShowSpeed's Crazy Japan IRL Stream Moment! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "v-ZcmolZ_ow",
+      "published_at": "2026-12-20T09:48:51.377692+00:00",
+      "source_video_id": "ol9DSmr-ipU",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 16917.94,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
