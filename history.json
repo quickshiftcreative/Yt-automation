@@ -1197,6 +1197,21 @@
       "slot": "news_long",
       "video_id": "Ms__8Ou77yA",
       "published_at": "2026-12-20T22:08:48.905388+00:00"
+    },
+    {
+      "topic": "Horrible Commercial Disguised as a Movie",
+      "title": "MoistCr1TiKaL Destroys Horrible Commercial Disguised As A Movie #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "dmjddBm3h60",
+      "published_at": "2026-12-21T00:49:00.160734+00:00",
+      "source_video_id": "X94l_abu3as",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12865.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
