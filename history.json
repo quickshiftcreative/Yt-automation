@@ -1220,6 +1220,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "hAa3p2JaClE",
       "published_at": "2026-12-21T06:28:47.139754+00:00"
+    },
+    {
+      "topic": "Lobster Salad Crisis",
+      "title": "MoistCr1TiKaL Reacts To The Absolute Worst Crisis #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "3sRhfTI30Ew",
+      "published_at": "2026-12-21T21:24:03.016192+00:00",
+      "source_video_id": "JcPEqj__LAQ",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
