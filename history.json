@@ -1212,6 +1212,14 @@
       "momentum_score": 12865.97,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "Google launches Gemini Helium: Can It Beat ChatGPT and Claude on AI Costs?",
+      "title": "Google Gemini Helium Just Dropped: Cut Coding & AI Costs By 80%",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "hAa3p2JaClE",
+      "published_at": "2026-12-21T06:28:47.139754+00:00"
     }
   ]
 }
