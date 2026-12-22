@@ -1274,6 +1274,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "xh85C1a_4cc",
       "published_at": "2026-12-22T07:11:22.925342+00:00"
+    },
+    {
+      "topic": "If Chat Beats Me I Give Them All My Money",
+      "title": "Ludwig Actually Lost All His Money to Chat... #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "e4nREdrFmM4",
+      "published_at": "2026-12-22T10:49:15.177814+00:00",
+      "source_video_id": "Mq8xMVmovRk",
+      "creator_handle": "@ludwig",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 11639.31,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
