@@ -1335,6 +1335,14 @@
       "momentum_score": 12055.63,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "AI Automation Workflows: Building Internal Agents for Business Efficiency",
+      "title": "Build This 3-Step AI Automation Workflow In 10 Minutes (Tutorial)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "0yWnj25PmhE",
+      "published_at": "2026-12-23T06:39:58.617220+00:00"
     }
   ]
 }
