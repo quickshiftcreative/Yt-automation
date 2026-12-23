@@ -1358,6 +1358,21 @@
       "momentum_score": 11214.81,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "irl stream in Singapore 🇸🇬",
+      "title": "IShowSpeed's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "H8pm58WDFbM",
+      "published_at": "2026-12-23T19:23:10.548809+00:00",
+      "source_video_id": "VnK2QEnDGjw",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 24340.09,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
