@@ -1343,6 +1343,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "0yWnj25PmhE",
       "published_at": "2026-12-23T06:39:58.617220+00:00"
+    },
+    {
+      "topic": "We Started a Metal Band (ft. Jacksepticeye)",
+      "title": "Valkyrae actually starts a metal band?! 🎸🤯 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "TU0os_hkfqQ",
+      "published_at": "2026-12-23T10:56:47.538554+00:00",
+      "source_video_id": "0A4erkzyQdI",
+      "creator_handle": "@Valkyrae",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 11214.81,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
