@@ -1320,6 +1320,21 @@
       "slot": "news_long",
       "video_id": "U8jMQULVBhA",
       "published_at": "2026-12-22T23:42:54.751287+00:00"
+    },
+    {
+      "topic": "They Chipped Him",
+      "title": "MoistCr1TiKaL Reacts To The Craziest Story Ever #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "Af4LrFM_8Gg",
+      "published_at": "2026-12-23T01:49:19.896716+00:00",
+      "source_video_id": "_iG6X7sz2AU",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
