@@ -1389,6 +1389,21 @@
       "slot": "news_long",
       "video_id": "0ARBUDVogbc",
       "published_at": "2026-12-23T23:39:32.806548+00:00"
+    },
+    {
+      "topic": "Are Periods That Painful",
+      "title": "MoistCr1TiKaL Tests The Ultimate Pain Simulator #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "yppZP12xE6E",
+      "published_at": "2026-12-24T01:57:23.376827+00:00",
+      "source_video_id": "FLs_SbSKgkk",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 13649.7,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
