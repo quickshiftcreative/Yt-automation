@@ -1412,6 +1412,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "sJ5x9ZW4g2Y",
       "published_at": "2026-12-24T06:51:34.763253+00:00"
+    },
+    {
+      "topic": "I JOINED BTS!",
+      "title": "ISHOWSPEED ACTUALLY JOINED BTS?! 😱 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "cGiSDY9J4Ig",
+      "published_at": "2026-12-24T10:58:50.533159+00:00",
+      "source_video_id": "OZahxEpKnqE",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 14409.9,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
