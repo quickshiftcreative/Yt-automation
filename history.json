@@ -1404,6 +1404,14 @@
       "momentum_score": 13649.7,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "How AI is changing AI research and everyday task automation",
+      "title": "How AI Is Changing AI Research Forever (Step-by-Step Tutorial)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "sJ5x9ZW4g2Y",
+      "published_at": "2026-12-24T06:51:34.763253+00:00"
     }
   ]
 }
