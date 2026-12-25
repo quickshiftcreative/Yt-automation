@@ -1481,6 +1481,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "6mKtsmewX44",
       "published_at": "2026-12-25T07:03:45.852096+00:00"
+    },
+    {
+      "topic": "DEA Larper",
+      "title": "MoistCr1TiKaL Reacts to the Craziest DEA Larper #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "giH7g0WPtbQ",
+      "published_at": "2026-12-25T11:09:57.547484+00:00",
+      "source_video_id": "Xca0zb56IMo",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 9885.15,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
