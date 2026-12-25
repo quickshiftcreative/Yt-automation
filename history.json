@@ -1458,6 +1458,21 @@
       "slot": "news_long",
       "video_id": "0-JM6zn2fbY",
       "published_at": "2026-12-24T23:29:17.059980+00:00"
+    },
+    {
+      "topic": "GTA 6 Bingo is Surprisingly Intense",
+      "title": "Ludwig tries the most intense GTA 6 bingo challenge ever! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "B39RmKCOR7I",
+      "published_at": "2026-12-25T01:52:01.242003+00:00",
+      "source_video_id": "CrCc2PlaCDw",
+      "creator_handle": "@ludwig",
+      "detected_game": "GTA 6",
+      "was_live": false,
+      "momentum_score": 10235.9,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
