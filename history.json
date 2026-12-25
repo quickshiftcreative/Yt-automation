@@ -1473,6 +1473,14 @@
       "momentum_score": 10235.9,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "AI Automation & Workflows: Practical AI Automation Tutorial for Beginners",
+      "title": "Build Your First AI Automation Workflow in 10 Minutes (No Code)",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "6mKtsmewX44",
+      "published_at": "2026-12-25T07:03:45.852096+00:00"
     }
   ]
 }
