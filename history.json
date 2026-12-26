@@ -1527,6 +1527,14 @@
       "momentum_score": 11214.81,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "How to Automate Workflows with AI and Free Tools",
+      "title": "Master AI Automation: Step-by-Step Tutorial for 2026",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "VRH7cz2_fTU",
+      "published_at": "2026-12-26T06:47:39.911342+00:00"
     }
   ]
 }
