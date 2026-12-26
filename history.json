@@ -1512,6 +1512,21 @@
       "slot": "news_long",
       "video_id": "lPyKZl3avnY",
       "published_at": "2026-12-25T23:22:26.297522+00:00"
+    },
+    {
+      "topic": "I Watched the Justin Timberlake Documentary",
+      "title": "MoistCr1TiKaL Destroys The New Justin Timberlake Documentary #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "fb_453Vvzac",
+      "published_at": "2026-12-26T01:50:51.642506+00:00",
+      "source_video_id": "sdd2u0PDkF8",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 11214.81,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
