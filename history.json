@@ -1535,6 +1535,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "VRH7cz2_fTU",
       "published_at": "2026-12-26T06:47:39.911342+00:00"
+    },
+    {
+      "topic": "irl stream in South Korea 🇰🇷 (Korean Subtitles)",
+      "title": "IShowSpeed Goes WILD in South Korea! 🇰🇷 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "ITSW0rETVS8",
+      "published_at": "2026-12-26T17:55:23.907701+00:00",
+      "source_video_id": "A9_aOWaeCt8",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 31679.73,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
