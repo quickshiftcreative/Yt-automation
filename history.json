@@ -1566,6 +1566,21 @@
       "slot": "news_long",
       "video_id": "GEVnNQMevCI",
       "published_at": "2026-12-26T22:37:43.213016+00:00"
+    },
+    {
+      "topic": "I Can't Stop Playing This",
+      "title": "MoistCr1TiKaL's Wildest Gaming Moment Caught Live! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "eBVwGoWC3Vo",
+      "published_at": "2026-12-27T01:08:18.286902+00:00",
+      "source_video_id": "EOEVYQpW7Ko",
+      "creator_handle": "@penguinz0",
+      "detected_game": "TRENDING GAME",
+      "was_live": false,
+      "momentum_score": 14781.98,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 86
     }
   ]
 }
