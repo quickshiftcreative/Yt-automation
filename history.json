@@ -1581,6 +1581,14 @@
       "momentum_score": 14781.98,
       "clip_duration_sec": 74.0,
       "clip_rating": 86
+    },
+    {
+      "topic": "Practical AI Automation Workflow Tutorial",
+      "title": "Master AI Automation Workflows in Minutes: Step-by-Step Tutorial",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "7d-LuBcpRrU",
+      "published_at": "2026-12-27T06:43:09.890167+00:00"
     }
   ]
 }
