@@ -1604,6 +1604,21 @@
       "momentum_score": 12464.35,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "She's So Weird",
+      "title": "MoistCr1TiKaL Reacts To The Weirdest Streamer Moments #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "d4vkJuSA7HE",
+      "published_at": "2026-12-27T18:17:08.015627+00:00",
+      "source_video_id": "vYoMS5OjmGA",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12464.35,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
