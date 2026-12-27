@@ -1589,6 +1589,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "7d-LuBcpRrU",
       "published_at": "2026-12-27T06:43:09.890167+00:00"
+    },
+    {
+      "topic": "Please Stop This Joe",
+      "title": "MoistCr1TiKaL Reacts To The Absolute Madness #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "B7s8mugCqbE",
+      "published_at": "2026-12-27T10:46:37.424311+00:00",
+      "source_video_id": "1RwCXm05E_c",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12464.35,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
