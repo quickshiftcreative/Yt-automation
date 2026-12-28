@@ -1658,6 +1658,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "htU-39mX2Rk",
       "published_at": "2026-12-28T07:31:58.104948+00:00"
+    },
+    {
+      "topic": "Food Influencer Wants Special Treatment",
+      "title": "MoistCr1TiKaL Destroys Entitled Food Influencer #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "G1KSGXPcXJ0",
+      "published_at": "2026-12-28T12:28:18.074194+00:00",
+      "source_video_id": "-EfyczPyRAQ",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12865.97,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
