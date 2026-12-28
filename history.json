@@ -1635,6 +1635,21 @@
       "slot": "news_long",
       "video_id": "y16Xws-QvAA",
       "published_at": "2026-12-27T22:50:07.176139+00:00"
+    },
+    {
+      "topic": "Didn't Know It Was This Out of Control",
+      "title": "MoistCr1TiKaL Reacts to Absolute Chaos #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "E5hAdkUiJzA",
+      "published_at": "2026-12-28T01:49:28.015686+00:00",
+      "source_video_id": "_UPVjrl2Z4w",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12464.35,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
