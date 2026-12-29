@@ -1712,6 +1712,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "rGBO_xq7d3Q",
       "published_at": "2026-12-29T08:00:48.296233+00:00"
+    },
+    {
+      "topic": "irl stream in Malaysia 🇲🇾",
+      "title": "IShowSpeed Goes Wild in Malaysia! 🇲🇾 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "k5UUevJ5DaQ",
+      "published_at": "2026-12-29T11:45:36.295633+00:00",
+      "source_video_id": "QmMJgqAf_vk",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 34317.87,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
