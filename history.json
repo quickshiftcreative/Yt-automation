@@ -1704,6 +1704,14 @@
       "momentum_score": 11398.52,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "AI Automation Tutorial: Enterprise Agents and Daily Productivity Workflows with Sema4.ai",
+      "title": "Build AI Agents That Handle Your Entire Weekly Routine in Minutes",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "rGBO_xq7d3Q",
+      "published_at": "2026-12-29T08:00:48.296233+00:00"
     }
   ]
 }
