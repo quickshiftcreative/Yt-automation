@@ -1689,6 +1689,21 @@
       "slot": "news_long",
       "video_id": "wdBUnjauoEc",
       "published_at": "2026-12-29T02:13:49.124654+00:00"
+    },
+    {
+      "topic": "Speedrunning Until I Beat Krillion",
+      "title": "Ludwig's Insane Speedrun Rage! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "ZjexbNLYVAk",
+      "published_at": "2026-12-29T04:04:43.001038+00:00",
+      "source_video_id": "WJNOit2ZaPg",
+      "creator_handle": "@ludwig",
+      "detected_game": "KRILLION",
+      "was_live": false,
+      "momentum_score": 11398.52,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
