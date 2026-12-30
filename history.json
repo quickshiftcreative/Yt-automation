@@ -1781,6 +1781,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "urcLfL-6zU4",
       "published_at": "2026-12-30T07:25:06.652193+00:00"
+    },
+    {
+      "topic": "Game So Horrible I Had to Yap About It",
+      "title": "MoistCr1TiKaL Destroys The Worst Game Ever Made #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "udNFSiSx9XI",
+      "published_at": "2026-12-30T11:19:49.988414+00:00",
+      "source_video_id": "4Lkpgza2qpM",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 10338.54,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
