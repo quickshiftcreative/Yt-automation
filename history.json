@@ -1796,6 +1796,21 @@
       "momentum_score": 10338.54,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "Playstation is Out of Control",
+      "title": "MoistCr1TiKaL Exposes PlayStation Madness #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "erbz3EUDhkk",
+      "published_at": "2026-12-30T19:57:56.020589+00:00",
+      "source_video_id": "EPY99bfHQRI",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 12055.63,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
