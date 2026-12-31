@@ -1865,6 +1865,21 @@
       "momentum_score": 9420.27,
       "clip_duration_sec": 74.0,
       "clip_rating": 88
+    },
+    {
+      "topic": "Beating Steam's Highest Rated Game",
+      "title": "Ludwig's Insane Reaction to Steam's Highest Rated Game! #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "AYbJ_1GckeM",
+      "published_at": "2026-12-31T20:15:44.793136+00:00",
+      "source_video_id": "hyO3H2-d84c",
+      "creator_handle": "@ludwig",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 9372.36,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 98
     }
   ]
 }
