@@ -1842,6 +1842,14 @@
       "momentum_score": 10338.54,
       "clip_duration_sec": 70.0,
       "clip_rating": 92
+    },
+    {
+      "topic": "AI Automation Tutorial: Building Your First Smart Workflow in 2026",
+      "title": "ai automation tutorial: Build Smart Systems in 10 Minutes",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "uOu38lhtHQk",
+      "published_at": "2026-12-31T07:25:04.558818+00:00"
     }
   ]
 }
