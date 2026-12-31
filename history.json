@@ -1827,6 +1827,21 @@
       "slot": "news_long",
       "video_id": "EqzrCgxzKd4",
       "published_at": "2026-12-31T00:11:51.229474+00:00"
+    },
+    {
+      "topic": "Probably the First Time That's Ever Happened",
+      "title": "This Has NEVER Happened In Gaming History #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "k2UL5n1VYls",
+      "published_at": "2026-12-31T01:59:48.762363+00:00",
+      "source_video_id": "-sQ34xScQhA",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 10338.54,
+      "clip_duration_sec": 70.0,
+      "clip_rating": 92
     }
   ]
 }
