@@ -1850,6 +1850,21 @@
       "slot": "ai_tutorial_long",
       "video_id": "uOu38lhtHQk",
       "published_at": "2026-12-31T07:25:04.558818+00:00"
+    },
+    {
+      "topic": "Streamer Drinking and Driving While Live Crashes Vehicle",
+      "title": "MoistCr1TiKaL Reacts to Wild Streamer Crash #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "JB0z5p1F7K0",
+      "published_at": "2026-12-31T11:37:26.918197+00:00",
+      "source_video_id": "6_n4mI1YCs0",
+      "creator_handle": "@penguinz0",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 9420.27,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 88
     }
   ]
 }
