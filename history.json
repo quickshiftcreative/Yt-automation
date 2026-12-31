@@ -1880,6 +1880,14 @@
       "momentum_score": 9372.36,
       "clip_duration_sec": 74.0,
       "clip_rating": 98
+    },
+    {
+      "topic": "grok 5",
+      "title": "Grok 5 Is Dropping Sooner Than You Think! 🤖🔥 #grok #grokbot #tech #Shorts",
+      "category": "tech",
+      "slot": "news_short",
+      "video_id": "l5Yabuiy25s",
+      "published_at": "2026-12-31T21:33:17.736937+00:00"
     }
   ]
 }
