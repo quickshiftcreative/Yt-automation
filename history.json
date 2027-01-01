@@ -1896,6 +1896,21 @@
       "slot": "news_long",
       "video_id": "D6zXHiGq7C4",
       "published_at": "2027-01-01T00:13:13.241246+00:00"
+    },
+    {
+      "topic": "irl stream in Dubai 🇦🇪 New Year's stream",
+      "title": "IShowSpeed Goes Absolutely Crazy in Dubai! 🇦🇪 #Shorts",
+      "category": "gaming",
+      "slot": "gaming_clip_short",
+      "video_id": "YK0fMZZiqSQ",
+      "published_at": "2027-01-01T02:12:59.483817+00:00",
+      "source_video_id": "QZqOLX2VQy4",
+      "creator_handle": "@IShowSpeed",
+      "detected_game": "GAMING",
+      "was_live": false,
+      "momentum_score": 9420.27,
+      "clip_duration_sec": 74.0,
+      "clip_rating": 85
     }
   ]
 }
