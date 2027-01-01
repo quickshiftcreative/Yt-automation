@@ -1911,6 +1911,14 @@
       "momentum_score": 9420.27,
       "clip_duration_sec": 74.0,
       "clip_rating": 85
+    },
+    {
+      "topic": "AI Automation Tutorial: Stop Repetitive Tasks & Build Free Custom Workflows",
+      "title": "ai automation tutorial | Stop Doing Manual Work and Build Your First AI Agent",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "i2jtaZm4DA8",
+      "published_at": "2027-01-01T07:50:25.576099+00:00"
     }
   ]
 }
