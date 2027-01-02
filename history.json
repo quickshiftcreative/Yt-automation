@@ -1935,6 +1935,14 @@
       "slot": "news_long",
       "video_id": "6qEJFkhp_Ic",
       "published_at": "2027-01-02T00:22:45.303421+00:00"
+    },
+    {
+      "topic": "[AI Automation & Workflows] Securing No-Code Automations: API Keys, Permissions and Audit Trails When Small Businesses Connect AI Tools",
+      "title": "Secure Your AI Workflows: API Key Best Practices & Safe No-Code Integrations",
+      "category": "ai",
+      "slot": "ai_tutorial_long",
+      "video_id": "gOLtc9C7isI",
+      "published_at": "2027-01-02T07:18:45.351927+00:00"
     }
   ]
 }
